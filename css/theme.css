@@ -1,0 +1,152 @@
+/* ============================================================
+ * 单词神殿 · 主题层:配色、字体、星空背景、希腊装饰
+ * ============================================================ */
+:root {
+  --bg-0: #0a0e1c;
+  --bg-1: #101628;
+  --bg-2: #1a2238;
+  --bg-3: #232e4e;
+  --gold: #d4af37;
+  --gold-bright: #f0d078;
+  --gold-dim: #8a742e;
+  --gold-faint: rgba(212, 175, 55, .14);
+  --ink: #e8e4d8;
+  --ink-dim: #9aa3b8;
+  --ink-faint: #5c6680;
+  --ok: #4fae6b;
+  --ok-faint: rgba(79, 174, 107, .16);
+  --fail: #c95a5a;
+  --fail-faint: rgba(201, 90, 90, .16);
+  --fuzzy: #d4af37;
+  --fuzzy-faint: rgba(212, 175, 55, .16);
+  --font-en: Georgia, Cambria, "Times New Roman", serif;
+  --font-zh-title: "KaiTi", "STKaiti", "SimKai", Georgia, serif;
+  --font-zh-body: "Microsoft YaHei", "PingFang SC", "SimSun", sans-serif;
+  --radius: 10px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, .55);
+  --shadow-soft: 0 2px 12px rgba(0, 0, 0, .35);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  font-family: var(--font-zh-body);
+  font-size: 15px;
+  color: var(--ink);
+  background-color: var(--bg-0);
+  background-image:
+    radial-gradient(ellipse 90% 55% at 50% 112%, rgba(212, 175, 55, .09), transparent 65%),
+    radial-gradient(1.4px 1.4px at 22px 34px, rgba(232, 228, 216, .8), transparent 55%),
+    radial-gradient(1px 1px at 121px 87px, rgba(232, 228, 216, .55), transparent 55%),
+    radial-gradient(1.2px 1.2px at 245px 156px, rgba(240, 208, 120, .7), transparent 55%),
+    radial-gradient(.9px .9px at 71px 199px, rgba(232, 228, 216, .45), transparent 55%),
+    radial-gradient(1.3px 1.3px at 189px 34px, rgba(232, 228, 216, .65), transparent 55%),
+    radial-gradient(1px 1px at 302px 228px, rgba(240, 208, 120, .5), transparent 55%),
+    radial-gradient(1.1px 1.1px at 56px 122px, rgba(232, 228, 216, .5), transparent 55%);
+  background-size: 100% 100%, 271px 271px, 271px 271px, 271px 271px, 271px 271px, 271px 271px, 271px 271px, 271px 271px;
+  background-attachment: fixed;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* 星光呼吸层 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1px 1px at 40px 60px, rgba(232, 228, 216, .5), transparent 55%),
+    radial-gradient(1.2px 1.2px at 140px 180px, rgba(240, 208, 120, .55), transparent 55%),
+    radial-gradient(.9px .9px at 220px 40px, rgba(232, 228, 216, .45), transparent 55%),
+    radial-gradient(1px 1px at 90px 250px, rgba(232, 228, 216, .4), transparent 55%),
+    radial-gradient(1.3px 1.3px at 300px 140px, rgba(232, 228, 216, .6), transparent 55%);
+  background-size: 337px 337px;
+  animation: twinkle 7s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+@keyframes twinkle { from { opacity: .25; } to { opacity: .9; } }
+
+#app { position: relative; z-index: 1; min-height: 100vh; }
+
+::selection { background: var(--gold-faint); color: var(--gold-bright); }
+
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: var(--bg-0); }
+::-webkit-scrollbar-thumb { background: var(--bg-3); border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold-dim); }
+
+/* ---------- 字体工具 ---------- */
+.en { font-family: var(--font-en); letter-spacing: .02em; }
+
+/* ---------- 图标 ---------- */
+.icon { width: 1em; height: 1em; display: inline-block; vertical-align: -0.12em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+/* ---------- 希腊回纹装饰带(内嵌 SVG 平铺,零外部依赖) ---------- */
+.meander {
+  height: 9px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='9'%3E%3Cpath d='M2 7V2h10v3H6v2h18V2h10v3h-6v2' fill='none' stroke='%238a742e' stroke-width='1.3'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+  opacity: .75;
+}
+
+.meander-thin {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-dim) 18%, var(--gold-dim) 82%, transparent);
+  opacity: .5;
+}
+
+/* ---------- 金色双线框卡片 ---------- */
+.frame {
+  position: relative;
+  background: linear-gradient(180deg, var(--bg-1), var(--bg-2));
+  border: 1px solid var(--gold-dim);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+}
+.frame::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 1px solid rgba(212, 175, 55, .22);
+  border-radius: calc(var(--radius) - 3px);
+  pointer-events: none;
+}
+
+/* 角饰 */
+.corner { position: absolute; width: 14px; height: 14px; color: var(--gold-dim); opacity: .8; }
+.corner::before, .corner::after { content: ""; position: absolute; background: currentColor; }
+.corner::before { width: 14px; height: 1.5px; top: 0; }
+.corner::after { width: 1.5px; height: 14px; left: 0; }
+.corner.tl { top: 6px; left: 6px; }
+.corner.tr { top: 6px; right: 6px; transform: scaleX(-1); }
+.corner.bl { bottom: 6px; left: 6px; transform: scaleY(-1); }
+.corner.br { bottom: 6px; right: 6px; transform: scale(-1); }
+
+/* ---------- 金色标题 ---------- */
+.gold-title {
+  font-family: var(--font-zh-title);
+  color: var(--gold-bright);
+  letter-spacing: .12em;
+  font-weight: normal;
+}
+
+/* ---------- 徽标 ---------- */
+.logo-text {
+  font-family: var(--font-en);
+  color: var(--gold-bright);
+  letter-spacing: .28em;
+  font-size: 15px;
+  font-weight: bold;
+}
+.logo-sub {
+  font-family: var(--font-zh-title);
+  color: var(--ink-dim);
+  font-size: 11px;
+  letter-spacing: .5em;
+  margin-left: 2px;
+}

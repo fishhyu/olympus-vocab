@@ -1,0 +1,5 @@
+# 本地文件,不上传到 GitHub
+.claude/
+tools/
+部署指南.md
+Snipaste_*.jpg
