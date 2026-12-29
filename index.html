@@ -3,16 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>单词神殿 · 六级词源背单词</title>
+<title>单词神殿 · 塔罗词阵</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="css/theme.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/tarot.css">
 </head>
 <body>
 
 <!-- ============ SVG 图标库(sprite,禁用 emoji 的替代方案) ============ -->
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-tarot" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m12 7.2 1.3 2.7 3 .4-2.2 2 .5 3-2.6-1.4-2.6 1.4.5-3-2.2-2 3-.4L12 7.2Z"/></symbol>
+  <symbol id="i-deck" viewBox="0 0 24 24"><rect x="8" y="3.5" width="12" height="15" rx="2"/><path d="M5.5 7v11A2.5 2.5 0 0 0 8 20.5h9.5"/><path d="M12 9.3v5.4M9.5 12h5"/></symbol>
   <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 9.6 12 3.2l8.5 6.4"/><path d="M5.5 8.8V20h13V8.8"/><path d="M9 20v-7M12 20v-7M15 20v-7M4 20h16"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.2C10 4.7 7.6 4.2 4 4.2v14c3.6 0 6 .5 8 2 2-1.5 4.4-2 8-2v-14c-3.6 0-6 .5-8 2Z"/><path d="M12 6.2v14"/></symbol>
   <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7.5" y="3.5" width="13" height="15" rx="2"/><path d="M4 7.5v11A2.5 2.5 0 0 0 6.5 21H16"/></symbol>
@@ -34,43 +37,34 @@
   <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9.5 6 6 6-6"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8"/><path d="M12 7.6v.05M12 11v6"/></symbol>
   <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.8 12S6.2 5.8 12 5.8 21.2 12 21.2 12 17.8 18.2 12 18.2 2.8 12 2.8 12Z"/><circle cx="12" cy="12" r="2.8"/></symbol>
-  <symbol id="i-ear" viewBox="0 0 24 24"><path d="M17 9a5 5 0 0 0-10 0c0 2.4 1.4 3.5 2.8 4.8 1.2 1.1 2 2 2 3.4 0 1.6-1 2.8-2.5 2.8"/><path d="M17 9c0 2.6-1.6 4-3 5.4"/><circle cx="11.8" cy="9" r="1.6"/></symbol>
-  <symbol id="i-column" viewBox="0 0 24 24"><path d="M4.5 20.5h15M6.5 17.5h11M8.5 17.5v-9M12 17.5v-9M15.5 17.5v-9M5 8.5h14M9.5 5.5 12 3l2.5 2.5v3"/></symbol>
-  <symbol id="i-laurel" viewBox="0 0 24 24"><path d="M12.5 21.5c-.3-7.5 2.2-12.8 8-16.5"/><path d="M17.6 8.6c-1.9-.4-3-1.9-3.1-4 2 .1 3.4 1.2 4 2.9M15 13.2c-1.8-.2-3.2-1.5-3.5-3.6 2.1-.2 3.8.7 4.7 2.4M13 17.7c-1.7-.3-2.9-1.7-3.1-3.7 2-.1 3.6 1 4.3 2.8"/></symbol>
-  <symbol id="i-owl" viewBox="0 0 24 24"><path d="M4.5 11.5a7.5 7.5 0 0 1 15 0v9l-2.8-1.8a4.8 4.8 0 0 1-9.4 0l-2.8 1.8v-9Z"/><circle cx="9.3" cy="11.3" r="1.3" fill="currentColor" stroke="none"/><circle cx="14.7" cy="11.3" r="1.3" fill="currentColor" stroke="none"/><path d="M8.2 6.5 5.8 4M15.8 6.5 18.2 4"/></symbol>
-  <symbol id="i-helmet" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 2.2C7.2 2.2 4 6.2 4 11v9.8h3.4v-4.6h1.4v4.6h6.4v-4.6h1.4v4.6H20V11c0-4.8-3.2-8.8-8-8.8Zm-2.4 9.3a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm5.2 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"/></symbol>
-  <symbol id="i-trident" viewBox="0 0 24 24"><path d="M12 21.5V3.5"/><path d="M6 3.5v4.2A6 6 0 0 0 12 13.5a6 6 0 0 0 6-6V3.5"/><path d="M9.5 21.5h5"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.3 14.7A8.6 8.6 0 0 1 9.3 3.7a8.6 8.6 0 1 0 11 11Z"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M4 7h3c2 0 3.2 1 4.3 2.6l3.4 4.8c1.1 1.6 2.3 2.6 4.3 2.6h2"/><path d="m18 14 3 3-3 3"/><path d="M4 17h3c1.4 0 2.4-.4 3.2-1.2M20 7h-2c-1.4 0-2.4.4-3.2 1.2"/><path d="m18 4 3 3-3 3"/></symbol>
+  <symbol id="i-cut" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.4"/><circle cx="6" cy="18" r="2.4"/><path d="m8 7.5 11 8.5M8 16.5 19 8"/></symbol>
+  <symbol id="i-flip" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5"/><path d="M18 3v4h-4"/><path d="M20 12a8 8 0 0 1-14 5"/><path d="M6 21v-4h4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
 </svg>
 
 <div id="app">
   <header id="topbar">
-    <a class="brand" data-nav="#/home">
-      <svg class="icon"><use href="#i-column"/></svg>
-      <span class="logo-text">OLYMPUS</span>
+    <a class="brand" data-nav="#/table">
+      <svg class="icon"><use href="#i-tarot"/></svg>
+      <span class="logo-text">ARCANA</span>
       <span class="logo-sub">单词神殿</span>
     </a>
-    <nav id="main-nav">
-      <button class="nav-item" data-view="home" data-nav="#/home"><svg class="icon"><use href="#i-home"/></svg>首页</button>
-      <button class="nav-item" data-view="stories" data-nav="#/stories"><svg class="icon"><use href="#i-book"/></svg>故事</button>
-      <button class="nav-item" data-view="cards" data-nav="#/cards"><svg class="icon"><use href="#i-cards"/></svg>卡片</button>
-      <button class="nav-item" data-view="quiz" data-nav="#/quiz"><svg class="icon"><use href="#i-target"/></svg>测验</button>
-      <button class="nav-item" data-view="spell" data-nav="#/spell"><svg class="icon"><use href="#i-quill"/></svg>拼写</button>
-      <button class="nav-item" data-view="review" data-nav="#/review"><svg class="icon"><use href="#i-refresh"/></svg>复习</button>
-      <button class="nav-item" data-view="stats" data-nav="#/stats"><svg class="icon"><use href="#i-chart"/></svg>统计</button>
-      <button class="nav-item" data-view="settings" data-nav="#/settings"><svg class="icon"><use href="#i-gear"/></svg>设置</button>
+    <nav id="main-nav" aria-label="主导航">
+      <button class="nav-item" data-view="table" data-nav="#/table"><svg class="icon"><use href="#i-tarot"/></svg>牌桌</button>
+      <button class="nav-item" data-view="deck" data-nav="#/deck"><svg class="icon"><use href="#i-deck"/></svg>牌库</button>
+      <button class="nav-item" data-view="practice" data-nav="#/practice"><svg class="icon"><use href="#i-quill"/></svg>修习</button>
+      <button class="nav-item" data-view="almanac" data-nav="#/almanac"><svg class="icon"><use href="#i-star"/></svg>星历</button>
     </nav>
+    <button class="gear-btn" id="gear-btn" data-nav="#/settings" aria-label="设置"><svg class="icon"><use href="#i-gear"/></svg></button>
   </header>
 
   <main id="main">
-    <section class="view" id="view-home"></section>
-    <section class="view" id="view-stories"></section>
-    <section class="view" id="view-story"></section>
-    <section class="view" id="view-cards"></section>
-    <section class="view" id="view-quiz"></section>
-    <section class="view" id="view-spell"></section>
-    <section class="view" id="view-review"></section>
-    <section class="view" id="view-stats"></section>
+    <section class="view" id="view-table"></section>
+    <section class="view" id="view-deck"></section>
+    <section class="view" id="view-practice"></section>
+    <section class="view" id="view-almanac"></section>
     <section class="view" id="view-settings"></section>
     <section class="view" id="view-session"></section>
   </main>
@@ -79,21 +73,19 @@
 <div id="toast"></div>
 
 <!-- ============ 脚本:严格依赖顺序,file:// 下不能用 ES Module ============ -->
+<script src="data/deck-data.js"></script>
 <script src="js/data.js"></script>
-<script src="data/batch1.js"></script>
-<script src="data/batch2.js"></script>
-<script src="data/batch3.js"></script>
-<script src="data/batch4.js"></script>
+<script src="js/tarot.js"></script>
 <script src="js/store.js"></script>
 <script src="js/cloud.js"></script>
 <script src="js/speech.js"></script>
 <script src="js/ui.js"></script>
+<script src="js/card-ui.js"></script>
 <script src="js/session.js"></script>
-<script src="js/views/home.js"></script>
-<script src="js/views/stories.js"></script>
+<script src="js/views/table.js"></script>
+<script src="js/views/deck.js"></script>
 <script src="js/views/practice.js"></script>
-<script src="js/views/review.js"></script>
-<script src="js/views/stats.js"></script>
+<script src="js/views/almanac.js"></script>
 <script src="js/views/settings.js"></script>
 
 <script>
@@ -101,25 +93,33 @@
 window.VIEWS = window.VIEWS || {};
 
 window.Router = {
-  go: function (h) { if (location.hash === h) handleRoute(); else location.hash = h; },
-  home: function () { this.go('#/home'); }
+  go: function (h) { if (location.hash === h) window.handleRoute(); else location.hash = h; },
+  home: function () { this.go('#/table'); }
 };
 
-function handleRoute() {
+const ROUTE_ALIAS = {
+  home: '#/table', stories: '#/deck', story: '#/deck', cards: '#/practice',
+  quiz: '#/practice', spell: '#/practice', review: '#/practice', stats: '#/almanac'
+};
+
+window.handleRoute = function () {
   if (document.body.classList.contains('in-session')) return; // 会话进行中不响应路由
-  const h = (location.hash || '').replace(/^#\/?/, '') || 'home';
+  const h = (location.hash || '').replace(/^#\/?/, '') || 'table';
   const parts = h.split('/');
-  const name = parts[0];
+  let name = parts[0];
   const param = parts.slice(1).join('/');
+  if (ROUTE_ALIAS[name]) { location.hash = ROUTE_ALIAS[name]; return; }
   const el = document.getElementById('view-' + name);
-  if (!el || !window.VIEWS[name]) { location.hash = '#/home'; return; }
+  if (!el || !window.VIEWS[name]) { location.hash = '#/table'; return; }
   document.querySelectorAll('.view').forEach(function (v) { v.classList.remove('active'); });
   el.classList.add('active');
   document.querySelectorAll('.nav-item').forEach(function (n) {
-    n.classList.toggle('active', n.dataset.view === name);
+    n.classList.toggle('active', n.dataset.view === name || (name === 'deck' && n.dataset.view === 'deck'));
   });
+  document.body.classList.toggle('on-settings', name === 'settings');
   window.VIEWS[name].render(param);
-}
+  window.scrollTo(0, 0);
+};
 
 /* 全局点击委托:跳转 + 生词弹卡 */
 document.addEventListener('click', function (e) {
@@ -129,10 +129,11 @@ document.addEventListener('click', function (e) {
   if (wl) { UI.showWordPop(wl.dataset.word, e.target); return; }
 });
 
-window.addEventListener('hashchange', handleRoute);
+window.addEventListener('hashchange', window.handleRoute);
 
 /* ============ 启动 ============ */
 VOCAB.finalize();
+TAROT.finalize();
 Store.init();
 Speech.init();
 Cloud.init();
@@ -144,7 +145,7 @@ Cloud.init();
     return;
   }
   Store.save(Store.K.session, null);
-  handleRoute();
+  window.handleRoute();
 })();
 </script>
 </body>

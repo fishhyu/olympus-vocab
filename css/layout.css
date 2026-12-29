@@ -19,6 +19,16 @@
 
 #main-nav { display: flex; gap: 4px; margin-left: auto; }
 
+.gear-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; margin-left: 4px; border-radius: 50%;
+  border: 1px solid transparent; background: none; color: var(--ink-dim);
+  cursor: pointer; transition: all .18s; flex-shrink: 0;
+}
+.gear-btn .icon { width: 19px; height: 19px; }
+.gear-btn:hover { color: var(--gold-bright); border-color: var(--gold-dim); background: var(--gold-faint); }
+body.on-settings .gear-btn { color: var(--gold-bright); border-color: var(--gold-dim); }
+
 .nav-item {
   display: flex;
   flex-direction: column;
@@ -38,7 +48,7 @@
 .nav-item:hover { color: var(--gold-bright); background: var(--gold-faint); }
 .nav-item.active { color: var(--gold-bright); background: var(--gold-faint); box-shadow: inset 0 -2px 0 var(--gold); }
 
-#main { max-width: 880px; margin: 0 auto; padding: 24px 18px 90px; }
+#main { max-width: 1080px; margin: 0 auto; padding: 24px 18px 90px; }
 
 /* ---------- 视图切换 ---------- */
 .view { display: none; animation: viewIn .28s ease; }
@@ -59,6 +69,8 @@ body.in-session #main { max-width: 760px; padding-top: 18px; }
   #topbar { padding: 8px 14px; gap: 10px; backdrop-filter: none; -webkit-backdrop-filter: none; }
   .logo-sub { display: none; }
   #main { padding: 16px 12px 84px; }
+  .gear-btn { margin-left: auto; }
+  body.on-settings .gear-btn { border-color: var(--gold); }
 
   #main-nav {
     position: fixed;

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "atlas",
+    "label": "Atlant / atla · 擎举与阿特拉斯"
+  },
+  {
+    "id": "argus",
+    "label": "spect / spic · 看"
+  },
+  {
+    "id": "wolf",
+    "label": "cred · 信"
+  },
+  {
+    "id": "zeus",
+    "label": "ject · 掷"
+  },
+  {
+    "id": "fates",
+    "label": "vert / vers / volv · 转"
+  },
+  {
+    "id": "pandora",
+    "label": "clud / clus · 关"
+  },
+  {
+    "id": "persephone",
+    "label": "cap / cept / ceiv · 抓"
+  },
+  {
+    "id": "hermes",
+    "label": "mit / miss · 送"
+  },
+  {
+    "id": "odyssey",
+    "label": "ven / vent · 来"
+  },
+  {
+    "id": "delphi",
+    "label": "log / logue · 说"
+  },
+  {
+    "id": "ariadne",
+    "label": "tract · 拉"
+  },
+  {
+    "id": "daedalus",
+    "label": "struct · 建"
+  },
+  {
+    "id": "sisyphus",
+    "label": "pos / pon / pose · 放"
+  },
+  {
+    "id": "antaeus",
+    "label": "tain / ten · 握"
+  },
+  {
+    "id": "prometheus",
+    "label": "press · 压"
+  },
+  {
+    "id": "midas",
+    "label": "sens / sent · 感"
+  },
+  {
+    "id": "atalanta",
+    "label": "curr / curs · 跑"
+  },
+  {
+    "id": "lethe",
+    "label": "flu / flux · 流"
+  },
+  {
+    "id": "achilles",
+    "label": "mort · 死"
+  },
+  {
+    "id": "muses",
+    "label": "mus · 缪斯 / phon · 声"
+  },
+  {
+    "id": "echo",
+    "label": "aud · 听 / flect / flex · 弯"
+  },
+  {
+    "id": "mnemosyne",
+    "label": "mem · 记"
+  },
+  {
+    "id": "cronus",
+    "label": "chron / tempor · 时间"
+  },
+  {
+    "id": "damocles",
+    "label": "pend / pens · 悬、称"
+  },
+  {
+    "id": "orestes",
+    "label": "jud / jur / just · 法"
+  },
+  {
+    "id": "phaethon",
+    "label": "luc / lumin / sol · 光"
+  },
+  {
+    "id": "sphinx",
+    "label": "solu / solv · 解"
+  },
+  {
+    "id": "thermopylae",
+    "label": "pel / puls · 推"
+  },
+  {
+    "id": "tortoise",
+    "label": "sist / st · 站 / celer · 快"
+  },
+  {
+    "id": "windsun",
+    "label": "fort · 强 / suade · 劝"
+  },
+  {
+    "id": "ants",
+    "label": "labor / oper · 劳作"
+  },
+  {
+    "id": "lionmouse",
+    "label": "grat · 喜、恩"
+  },
+  {
+    "id": "saturn",
+    "label": "sat · 满 / sal · 盐"
+  },
+  {
+    "id": "caesar",
+    "label": "vis / vid · 看"
+  },
+  {
+    "id": "romulus",
+    "label": "urb · 城 / mun · 公共"
+  },
+  {
+    "id": "genesis",
+    "label": "gen · 生"
+  },
+  {
+    "id": "noah",
+    "label": "nav · 船 / luv · 洗"
+  },
+  {
+    "id": "david",
+    "label": "val · 强、值"
+  },
+  {
+    "id": "ragnarok",
+    "label": "rupt · 破"
+  },
+  {
+    "id": "odin",
+    "label": "sacr / sanct · 神圣"
+  }
+]

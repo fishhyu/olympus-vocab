@@ -13,7 +13,7 @@ window.Session = (function () {
   function run(opts) {
     st = {
       title: opts.title || '学习',
-      retHash: opts.retHash || (document.body.classList.contains('in-session') ? '#/home' : location.hash) || '#/home',
+      retHash: opts.retHash || (document.body.classList.contains('in-session') ? '#/table' : location.hash) || '#/table',
       items: opts.ids.map(function (id) {
         return { id: id, mode: opts.mode === 'mixed' ? modeForWord(id) : opts.mode };
       }),
@@ -72,7 +72,7 @@ window.Session = (function () {
   }
   function resume(snap) {
     st = {
-      title: snap.title, retHash: snap.retHash || '#/home', isNew: snap.isNew || {},
+      title: snap.title, retHash: snap.retHash || '#/table', isNew: snap.isNew || {},
       idx: snap.idx, counts: snap.counts || { ok: 0, fuzzy: 0, fail: 0 },
       items: snap.items, active: null,
       srcOpts: { mode: 'mixed', ids: snap.items.map(function (i) { return i.id; }), title: snap.title, isNew: snap.isNew || {} }
@@ -186,7 +186,7 @@ window.Session = (function () {
       (w.etym ? '<div class="card-etym">' + UI.esc(w.etym) + '</div>' : '') +
       (w.root ? '<div><span class="root-tag">' + UI.icon('info') + ' <b>' + UI.esc(w.root) + '</b></span></div>' : '') +
       (w.ex ? '<div class="card-ex"><span class="en">' + UI.esc(w.ex) + '</span><br>' + UI.esc(w.exZh || '') + '</div>' : '') +
-      '<button class="story-link" data-goto-story="' + UI.esc(w.storyId) + '">' + UI.icon('book') + ' 回看本族故事</button>' +
+      '<button class="story-link" data-goto-card="' + UI.esc(w.cardId) + '">' + UI.icon('cards') + ' 回看这张牌</button>' +
       '</div>' +
       '</div></div>' +
       '<div class="grade-row" id="grade-row" style="visibility:hidden">' +
@@ -206,10 +206,10 @@ window.Session = (function () {
     card.onclick = flip;
     box.querySelector('.say-btn').onclick = function (e) { e.stopPropagation(); Speech.speak(w.w); };
     box.querySelector('.story-link').onclick = function () {
-      UI.confirmModal('跳去故事页?', '当前学习进度已保存,看完故事可以重新开始。', function () {
+      UI.confirmModal('跳去牌库?', '当前学习进度已保存，看完这张牌可以重新开始。', function () {
         clearSnapshot();
         document.body.classList.remove('in-session');
-        Router.go('#/story/' + w.storyId);
+        Router.go('#/deck/' + w.cardId);
       });
     };
     gr.querySelectorAll('.grade-btn').forEach(function (b) {
@@ -222,7 +222,7 @@ window.Session = (function () {
   /* ---------- 题型二:四选一 ---------- */
   function buildOptions(answer) {
     const pool = Object.keys(VOCAB.words).map(function (id) { return VOCAB.words[id]; });
-    const fam = UI.shuffle(pool.filter(function (x) { return x.storyId === answer.storyId && x.id !== answer.id; }));
+    const fam = UI.shuffle(pool.filter(function (x) { return x.rootGroup === answer.rootGroup && x.id !== answer.id; }));
     let ds = fam.slice(0, 3);
     if (ds.length < 3) {
       const rest = UI.shuffle(pool.filter(function (x) { return x.id !== answer.id && ds.indexOf(x) < 0; }));
@@ -269,19 +269,19 @@ window.Session = (function () {
         if (btn) btn.classList.add('wrong');
         const right = box.querySelector('.opt[data-id="' + w.id + '"]');
         if (right) right.classList.add('correct');
-        const story = VOCAB.storyById[w.storyId];
+        const card = TAROT.cardById[w.cardId];
         fb.innerHTML =
           '<div class="corr">' +
           '<div class="corr-head">' + UI.icon('cross') + ' 正确答案:<b>' + (en2zh ? UI.esc(w.mean) : UI.esc(w.w)) + '</b></div>' +
           (w.etym ? '<div class="card-etym">' + UI.esc(w.etym) + '</div>' : '') +
-          '<div style="margin-top:10px"><button class="story-link fb-story">' + UI.icon('book') + ' 回看《' + UI.esc(story ? story.title : '') + '》</button></div>' +
+          '<div style="margin-top:10px"><button class="story-link fb-story">' + UI.icon('cards') + ' 打开「' + UI.esc(card ? card.name : '这张牌') + '」</button></div>' +
           '<div class="modal-actions" style="justify-content:flex-start"><button class="btn primary fb-next">下一题 (Enter)</button></div>' +
           '</div>';
         fb.querySelector('.fb-story').onclick = function () {
-          UI.confirmModal('跳去故事页?', '本题已记为不认识,进度已保存。', function () {
+          UI.confirmModal('跳去牌库?', '本题已记为不认识，进度已保存。', function () {
             clearSnapshot();
             document.body.classList.remove('in-session');
-            Router.go('#/story/' + w.storyId);
+            Router.go('#/deck/' + w.cardId);
           });
         };
         fb.querySelector('.fb-next').onclick = function () { grade('fail'); };

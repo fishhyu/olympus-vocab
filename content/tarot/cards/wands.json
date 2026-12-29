@@ -1,0 +1,128 @@
+[
+  {
+    "id": "wands-01", "order": 22, "name": "权杖首牌", "nameEn": "Ace of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "ace",
+    "image": "assets/tarot/rws/wands-01.webp",
+    "alt": "权杖首牌：云中伸出的手与发芽的权杖",
+    "upright": { "keywords": ["新火种", "行动契机", "开始"], "text": "一根木杖从云中伸出，嫩芽已经冒头。别等万事俱备，先抓住那一点火星。" },
+    "reversed": { "keywords": ["迟迟不启动", "方向不清", "热情退却"], "text": "想法很多，落地很少；把目标缩到今天能完成的一步。" },
+    "reading": "云中伸出一只握着权杖的手，杖尖冒出新芽。这是一个说干就干的时刻：先承认自己[[capable]]，也[[admit]]自己还没有全部答案；给自己一张[[admission]]的票，允许从门外走进来。与其等灵感，不如先做一个清楚的[[objective]]，然后动手去[[invent]]：再小的[[invention]]也胜过完美的空想。每个[[inventor]]都经历过笨拙的第一版，火种不是成功本身，而是愿意开始的勇气。"
+  },
+  {
+    "id": "wands-02", "order": 23, "name": "权杖二", "nameEn": "Two of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "2",
+    "image": "assets/tarot/rws/wands-02.webp",
+    "alt": "权杖二：城墙上手托地球仪的人",
+    "upright": { "keywords": ["规划", "远望", "选择方向"], "text": "手里握着地球仪，人却还没离开城堡。选择方向，比急着出发更重要。" },
+    "reversed": { "keywords": ["犹豫不决", "野心落空", "害怕离开"], "text": "既想要安稳，又想要远方；先诚实写下自己愿意付出的代价。" },
+    "reading": "权杖二中的人站在城墙上，手里托着一颗小小的地球仪，望着海面。他知道自己的[[position]]：此刻还在准备期，不必假装已经出发。他选一个[[positive]]的角度看未知，把一闪而过的念头写成[[proposal]]，再认真地向自己也向同伴[[propose]]：到底想成就什么？当[[purpose]]变得清楚，手里的地图才会指路，而不只是装饰。"
+  },
+  {
+    "id": "wands-03", "order": 24, "name": "权杖三", "nameEn": "Three of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "3",
+    "image": "assets/tarot/rws/wands-03.webp",
+    "alt": "权杖三：山顶远望海面船只的人",
+    "upright": { "keywords": ["远见", "等待归航", "扩展"], "text": "站在高处，看见更远的海岸。计划不是控制风向，而是提前准备好船。" },
+    "reversed": { "keywords": ["目光短浅", "计划落空", "准备不足"], "text": "只看眼前收益，忽略了风险与余地；给自己留一笔准备，给别人留一条退路。" },
+    "reading": "权杖三中的人站在山顶，背对来路，望向海上的船。他先[[survey]]整片海面，再决定把货发往哪里；一份可靠的计划，要[[provide]]清楚的时间表，也要留足[[provision]]，以防风向突然改变。他愿意把一项重要任务交给[[commission]]，也明白每一笔投入最终要变成可持续的[[revenue]]。远见不是预言，而是在晴天修屋顶。"
+  },
+  {
+    "id": "wands-04", "order": 25, "name": "权杖四", "nameEn": "Four of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "4",
+    "image": "assets/tarot/rws/wands-04.webp",
+    "alt": "权杖四：花环搭成的门与庆祝的人群",
+    "upright": { "keywords": ["庆祝", "安家", "阶段圆满"], "text": "四根权杖搭起花棚，人们举起花环。值得庆祝的时刻，不必等全部完成。" },
+    "reversed": { "keywords": ["迟迟不庆祝", "归属感缺失", "家里不安"], "text": "人在热闹里，却觉得自己没有位置；先为自己搭一个小小的花棚。" },
+    "reading": "权杖四搭起一座花棚，人们举着花环迎接归人。一个社区要让人安心，先要[[permit]]不同的声音进门，给每个人说话与沉默的[[permission]]；如果只有统一的调子，庆祝就会变成[[cacophony]]，而不是和谐悦耳的[[symphony]]。城郊的[[suburb]]与新[[suburban]]的街道，并不比城里低一等；真正[[urbane]]的礼貌，是让刚搬来的人也感到被欢迎。随着城市继续[[urbanize]]，他们特意在广场边种下一棵[[olive]]：愿这里既有发展的速度，也有坐下来吃饭的从容。"
+  },
+  {
+    "id": "wands-05", "order": 26, "name": "权杖五", "nameEn": "Five of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "5",
+    "image": "assets/tarot/rws/wands-05.webp",
+    "alt": "权杖五：五个挥杖混战的人",
+    "upright": { "keywords": ["竞争", "冲突", "混战"], "text": "五个人各挥权杖，谁也没真正打中谁。声音很大，目标却很模糊。" },
+    "reversed": { "keywords": ["回避冲突", "内耗", "暗中较劲"], "text": "表面安静，底下较劲；把冲突摆上桌面，比互相排斥更有用。" },
+    "reading": "五根权杖在人群上方交错，像一场没有规则的比赛。面对[[adverse]]的局面，大声驱赶并不能让问题消失，只会让人本能地[[repel]]对方，甚至说出[[repulsive]]的话。把不合群的人[[expel]]出门很容易，可一纸[[expulsion]]并不能教会任何人合作。混战之后，真正需要问的是：我们究竟在争什么？"
+  },
+  {
+    "id": "wands-06", "order": 27, "name": "权杖六", "nameEn": "Six of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "6",
+    "image": "assets/tarot/rws/wands-06.webp",
+    "alt": "权杖六：戴桂冠的骑手穿过欢呼人群",
+    "upright": { "keywords": ["胜利", "被看见", "认可"], "text": "骑手的桂冠被人群看见，但他知道，真正的胜利不只是掌声。" },
+    "reversed": { "keywords": ["虚荣", "骄傲", "害怕不被认可"], "text": "把掌声当成燃料，掌声停下就迷失；先为自己确认这次做对了什么。" },
+    "reading": "权杖六上的骑手戴着桂冠，穿过欢呼的人群。他当然希望自己的努力被看见，于是也要让更多人知道自己的主张，去[[advertise]]、去展示。当一种做法足够[[prevalent]]，它的[[prevalence]]会给人安全感，但他仍要问：这次[[prevail]]，是因为它真的更好，还是只是声音更大？他把[[credit]]分给一路托住他的人，也知道真正的自信不靠掌声维持。"
+  },
+  {
+    "id": "wands-07", "order": 28, "name": "权杖七", "nameEn": "Seven of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "7",
+    "image": "assets/tarot/rws/wands-07.webp",
+    "alt": "权杖七：站在高处以一敌六的人",
+    "upright": { "keywords": ["守住立场", "防御", "勇气"], "text": "站在高处，必须守住自己的位置。不是每个质疑都值得回应，但底线要自己站稳。" },
+    "reversed": { "keywords": ["疲惫", "四处防卫", "放弃阵地"], "text": "把每句话都当成进攻，最后耗空自己；分清哪些值得抵抗。" },
+    "reading": "权杖七中的人站在山坡上，六根权杖从下方伸来。他选择[[resist]]，不是因为好斗，而是因为有些边界一旦退让，自己就不再是自己。外界的[[resistance]]会让人疲惫，也在提醒他：这恰恰证明了自己的选择还有重量。守住一块能让内心安放的地方，就是守住自己的[[existence]]。"
+  },
+  {
+    "id": "wands-08", "order": 29, "name": "权杖八", "nameEn": "Eight of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "8",
+    "image": "assets/tarot/rws/wands-08.webp",
+    "alt": "权杖八：八根权杖在晴空飞驰",
+    "upright": { "keywords": ["讯息抵达", "加速", "行动"], "text": "八根权杖在空中齐齐飞过。别在发射前反复检查，先让消息到达它该去的地方。" },
+    "reversed": { "keywords": ["信息混乱", "操之过急", "沟通失误"], "text": "发得太快，没确认就按下发送；停一停，比事后撤回更省力。" },
+    "reading": "权杖八上，八根权杖在晴空里飞驰，像一排离弦的箭。一个念头被迅速[[transmit]]出去，每一次[[transmission]]都带着能量；但速度快不等于方向对。按错按钮会把自己从座位里[[eject]]出去，未经思考就把情绪[[inject]]进对话，一针[[injection]]就让原本的好意过敏。发出的[[message]]像一枚[[missile]]，出手之后就只能等它落到对方心里；所以在按下发送前，先看清目的地。"
+  },
+  {
+    "id": "wands-09", "order": 30, "name": "权杖九", "nameEn": "Nine of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "9",
+    "image": "assets/tarot/rws/wands-09.webp",
+    "alt": "权杖九：头上缠绷带、仍紧握权杖的人",
+    "upright": { "keywords": ["韧性", "最后坚持", "警觉"], "text": "带着伤仍然站着。不是每一次坚持都有掌声，但每一次都会留下一点力量。" },
+    "reversed": { "keywords": ["过度戒备", "精疲力竭", "不愿求助"], "text": "把每道墙都加高，最后连光也进不来；偶尔放下权杖，不是认输。" },
+    "reading": "权杖九中的人头上缠着绷带，手里仍紧握权杖。他知道长路不是靠一时的热血走完的，而是靠[[persistent]]的守候与[[tenacious]]的韧性。他把每一次小胜用来[[fortify]]内心，而不是筑起一座谁也进不来的[[fortress]]；因为他明白，真正的[[effort]]不是把自己逼到极限，而是在能休息的时候允许自己休息，然后再站起来。"
+  },
+  {
+    "id": "wands-10", "order": 31, "name": "权杖十", "nameEn": "Ten of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "10",
+    "image": "assets/tarot/rws/wands-10.webp",
+    "alt": "权杖十：抱着十根权杖弯腰前行的人",
+    "upright": { "keywords": ["过载", "承担太多", "接近终点"], "text": "抱着十根权杖，看不见前方的路。不是所有责任都属于你，放下几根不是失职。" },
+    "reversed": { "keywords": ["拒绝分担", "终于放下", "学会委托"], "text": "一边硬撑，一边埋怨没人帮；把清单摊开，把部分交出去。" },
+    "reading": "权杖十中的人弯着腰，把十根权杖全抱在怀里，连前方的路都被挡住了。他试图把压力[[compress]]成更小的一块，可情绪不会消失：被积压的重量会让人[[depress]]，长时间的低落甚至走向[[depression]]。当外界的规则试图[[oppress]]他，[[oppression]]与自我苛责一起压下来，[[pressure]]会逼人把真正想说的话全部[[suppress]]。请把清单摊开，把不属于自己的那几根放下；先[[dispel]]“只有我能扛”的念头，肩膀才有余地重新呼吸。"
+  },
+  {
+    "id": "wands-page", "order": 32, "name": "权杖侍从", "nameEn": "Page of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "page",
+    "image": "assets/tarot/rws/wands-page.webp",
+    "alt": "权杖侍从：举着权杖、仰望杖尖的年轻人",
+    "upright": { "keywords": ["探索", "试错", "跃跃欲试"], "text": "年轻的信使举着权杖，还没想好要说什么，已经先迈出了门。" },
+    "reversed": { "keywords": ["三分钟热度", "夸夸其谈", "方向散乱"], "text": "兴奋地说了一整晚，第二天就忘了；先做完一件小事。" },
+    "reading": "权杖侍从背起行囊，想去看看山外发生的事。他计划一次短途的[[excursion]]，把路上遇到的每一次[[occurrence]]都当作线索；有些问题会[[recur]]，那说明它值得写下来慢慢研究。他不怕计划还粗糙，愿意先拿出一个[[elaborate]]的草案，再在路上修改——探索的意义，本来就藏在出发后的修订里。"
+  },
+  {
+    "id": "wands-knight", "order": 33, "name": "权杖骑士", "nameEn": "Knight of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "knight",
+    "image": "assets/tarot/rws/wands-knight.webp",
+    "alt": "权杖骑士：策马扬鞭、斗篷飞扬的骑士",
+    "upright": { "keywords": ["冲劲", "出发", "追逐目标"], "text": "策马向前，风在耳边。行动力是天赋，但需要方向来驾驭。" },
+    "reversed": { "keywords": ["鲁莽", "急躁", "半途而废"], "text": "被一股冲动带着跑，却不知为何出发；先让心跳慢下来，再决定往哪冲。" },
+    "reading": "权杖骑士策马扬鞭，斗篷被风拉成一道火焰。他的脉搏随着马蹄[[pulse]]加快，一股[[impulse]]推着他向前，连[[propulsion]]都像来自内心，而不是身后的风。他懂得用行动[[propel]]事情发生，却也容易被同一股劲带着变成[[impulsive]]的人。真正的先锋不是跑得最快的人，而是能在加速时仍记得方向的人。"
+  },
+  {
+    "id": "wands-queen", "order": 34, "name": "权杖王后", "nameEn": "Queen of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "queen",
+    "image": "assets/tarot/rws/wands-queen.webp",
+    "alt": "权杖王后：手持向日葵与权杖、脚边有黑猫",
+    "upright": { "keywords": ["自信", "魅力", "热情"], "text": "她坐在向日葵之间，手握权杖，花猫在脚边。真正的魅力来自清楚自己要什么。" },
+    "reversed": { "keywords": ["嫉妒", "控制欲", "过度表现"], "text": "把别人的目光当成存在的证明，容易失去自己的中心；先收回力量。" },
+    "reading": "权杖王后坐在向日葵与狮子之间，脚边蜷着一只黑猫。她不需要大声说话，就能[[attract]]人们的目光；她的[[attraction]]不来自刻意讨好，而是来自蓬勃的生命力。人们觉得她[[attractive]]，也愿意听一位[[influential]]的人分享判断；她[[express]]观点时坦率而温暖，微笑与眼神都是真实的[[expression]]。她知道真正的自信不是“所有人都喜欢我”，而是即使无人鼓掌，也愿意点亮自己的火。"
+  },
+  {
+    "id": "wands-king", "order": 35, "name": "权杖国王", "nameEn": "King of Wands",
+    "arcana": "minor", "suit": "wands", "rank": "king",
+    "image": "assets/tarot/rws/wands-king.webp",
+    "alt": "权杖国王：火焰纹王座上的君主",
+    "upright": { "keywords": ["领导", "愿景", "把火变成事业"], "text": "他坐在火蜥蜴纹样的王座上，手里的权杖不是打人的棍子，而是点火的引信。" },
+    "reversed": { "keywords": ["独断", "急躁", "滥用权威"], "text": "把命令当成沟通，把服从当成忠诚；先问自己是否给出了清楚的方向。" },
+    "reading": "权杖国王坐在火焰般的王座上，目光望向远处。他清楚自己的[[mission]]，并愿意把愿景变成规则，让团队能靠制度而不是热情运行。他会在必要时[[enforce]]约定，但[[enforcement]]的目的不是证明谁权力大，而是保护所有人都能安心把事做完。他学着[[supervise]]而非事无巨细地接管，也知道适当的[[supervision]]能让年轻人放心去试；真正的领导者，是把火种交出去的人。"
+  }
+]

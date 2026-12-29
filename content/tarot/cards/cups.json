@@ -1,0 +1,128 @@
+[
+  {
+    "id": "cups-01", "order": 36, "name": "圣杯首牌", "nameEn": "Ace of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "ace",
+    "image": "assets/tarot/rws/cups-01.webp",
+    "alt": "圣杯首牌：云中托杯的手与五道清泉",
+    "upright": { "keywords": ["新的感受", "情感萌芽", "敞开"], "text": "圣杯里涌出五道清泉，莲花与白鸽停在杯沿。允许心重新打开。" },
+    "reversed": { "keywords": ["情感压抑", "感受过载", "心门紧闭"], "text": "不是每一阵情绪都要立刻处理；先分清自己的感受和别人的期待。" },
+    "reading": "云中伸出一只托着圣杯的手，杯中清水不断溢出。新感情刚萌芽时，人往往格外[[sensitive]]：一个眼神、一句语气都可能掀起涟漪，高[[sensitivity]]不是缺点，而是还没学会调节的触须。[[sensory]]的记忆会先于语言抵达——一首歌、一种气味，都可能让心重新打开。请珍惜这份清澈，也记得给杯沿留一点边，别让它一次次溢到地上。"
+  },
+  {
+    "id": "cups-02", "order": 37, "name": "圣杯二", "nameEn": "Two of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "2",
+    "image": "assets/tarot/rws/cups-02.webp",
+    "alt": "圣杯二：两人举杯相望，中间有双蛇杖",
+    "upright": { "keywords": ["双向连接", "和解", "平等的爱"], "text": "两个人举杯相望，双蛇杖立在中间。好的关系从互相听见开始。" },
+    "reversed": { "keywords": ["失衡", "猜疑", "不愿倾听"], "text": "只想被接受，却不肯接受对方的不同；诚实的异议不是背叛。" },
+    "reading": "圣杯二中，两个人举起金杯，目光落在彼此身上。信任不是一句[[credible]]的保证，而是在一次次交往里长出[[incredible]]的默契。他们允许对方[[assent]]，也允许彼此[[dissent]]；因为真正的[[accept]]不是把对方改造成自己，而是[[acceptance]]他本来的样子。举杯的姿势很轻，愿意长期听对方说完，才是关系里最重的部分。"
+  },
+  {
+    "id": "cups-03", "order": 38, "name": "圣杯三", "nameEn": "Three of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "3",
+    "image": "assets/tarot/rws/cups-03.webp",
+    "alt": "圣杯三：三位女子举杯跳舞",
+    "upright": { "keywords": ["友谊", "庆祝", "共享喜悦"], "text": "三位女子举起金杯，脚下的果实堆成圆。快乐需要被分享，才会长出根。" },
+    "reversed": { "keywords": ["表面热闹", "过度社交", "流言"], "text": "在人群里笑得很响，却没有一句真话；找一个人认真庆祝就够了。" },
+    "reading": "三位女子在果园里举起金杯，裙摆随着舞步扬起。她站在[[auditorium]]的门口，等着欢迎台下的[[audience]]，也准备为朋友的每一次好消息大声说一句“[[congratulate]]”。而那句真诚的[[congratulation]]并不费力，却能让一个人记很久：快乐被看见的时候，会变得更结实。"
+  },
+  {
+    "id": "cups-04", "order": 39, "name": "圣杯四", "nameEn": "Four of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "4",
+    "image": "assets/tarot/rws/cups-04.webp",
+    "alt": "圣杯四：树下抱臂坐着、不看第四只杯的人",
+    "upright": { "keywords": ["静观", "倦怠", "重新评估"], "text": "树下的人抱臂坐着，没有看见云中递来的杯子。停下来反思不是错，但别把心门关死。" },
+    "reversed": { "keywords": ["错过机会", "沉溺不满", "重新接受"], "text": "只盯着已经失去的，就看不见眼前伸来的手；抬头看看。" },
+    "reading": "圣杯四中的人坐在树下，双臂抱胸，望着面前的三个杯子。云里伸出的第四只杯子，他暂时没有看见。他需要一段独处的时间来[[reflect]]：在安静的[[reflection]]里，看清水面上自己的倒影，也分清哪些只是本能的[[reflex]]。他懂得以[[respect]]对待自己的疲惫，也知道[[respectable]]的生活不必时时精彩；只是当别人递来善意，他提醒自己保持[[respectful]]，抬起头，别让沉思变成拒绝。"
+  },
+  {
+    "id": "cups-05", "order": 40, "name": "圣杯五", "nameEn": "Five of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "5",
+    "image": "assets/tarot/rws/cups-05.webp",
+    "alt": "圣杯五：黑衣人看着三只倒下的杯子",
+    "upright": { "keywords": ["失去", "哀伤", "回望"], "text": "三只杯子倒了，两只还立着。哀伤需要被允许，但别让失去吞掉尚存的东西。" },
+    "reversed": { "keywords": ["学着放下", "走出遗憾", "重新看见"], "text": "不是叫你忘记，而是不让遗憾替你决定以后；把回忆摆回它该在的位置。" },
+    "reading": "圣杯五中的人披着黑色斗篷，低头看着倒下的三只杯子，没有注意到身后还有两只立着。失去会让人[[resent]]命运，心里积起[[resentment]]，连看到旧照片也会变得[[sentimental]]。这些都不是软弱，而是在乎的证明。等他终于肯转身，会发现桥还在，远处还有一座房子：哀伤可以同行，但不必永远坐在驾驶位。"
+  },
+  {
+    "id": "cups-06", "order": 41, "name": "圣杯六", "nameEn": "Six of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "6",
+    "image": "assets/tarot/rws/cups-06.webp",
+    "alt": "圣杯六：旧院子里两个孩子递花",
+    "upright": { "keywords": ["怀旧", "童年", "纯真的善意"], "text": "两个孩子把花递进旧院子。回忆不是退路，而是提醒你曾经相信过什么。" },
+    "reversed": { "keywords": ["困在过去", "滤镜化回忆", "拒绝长大"], "text": "把过去擦得太亮，就容易嫌弃现在；记住温暖，而不是住在里面。" },
+    "reading": "圣杯六中，一个孩子把装满白花的杯子递给另一个孩子，背景是旧宅与石板路。人会在某个瞬间突然[[remember]]起小时候的味道，那段[[memory]]像一盏小灯，照见最初相信的东西。有人把它写进[[memoir]]，也有人以一束花作为[[remembrance]]。过去值得被温柔保存，但它的意义是提醒你现在仍可以那样笑，而不是要求你回到从前。"
+  },
+  {
+    "id": "cups-07", "order": 42, "name": "圣杯七", "nameEn": "Seven of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "7",
+    "image": "assets/tarot/rws/cups-07.webp",
+    "alt": "圣杯七：云中七只装着不同幻象的杯子",
+    "upright": { "keywords": ["选择过多", "幻想", "诱惑"], "text": "七只杯子浮在云中，装着城堡、珠宝、蛇与花环。选择太多时，先分清想要和幻象。" },
+    "reversed": { "keywords": ["看清现实", "做出选择", "幻灭"], "text": "把不切实际的选项拿掉，剩下的才值得投入。" },
+    "reading": "圣杯七中的人面对云中的七只杯子，每一只都闪着不同的光。世界会同时给出[[diverse]]的[[prospect]]，每个[[prospective]]计划都像在说“选我吧”。可选项太多时，多出来的贪心只会变成[[superfluous]]的负担，让人迟迟不敢决定。他提醒自己：盲目上船可能[[incur]]本可避免的损失，而真正重要的机会，也许不会用最喧哗的方式[[occur]]。先辨清幻象，再把双手伸向最想要的那一只。"
+  },
+  {
+    "id": "cups-08", "order": 43, "name": "圣杯八", "nameEn": "Eight of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "8",
+    "image": "assets/tarot/rws/cups-08.webp",
+    "alt": "圣杯八：月下背对杯子走向山的人",
+    "upright": { "keywords": ["离开", "寻找更深的意义", "诚实"], "text": "背对整齐的杯子，向山走去。离开不是忘恩负义，而是诚实面对内心的空缺。" },
+    "reversed": { "keywords": ["犹豫离开", "害怕孤独", "反复回头"], "text": "明知该走却反复回头；先弄清是舍不得人，还是舍不得习惯。" },
+    "reading": "圣杯八中的人背对八只整齐的杯子，拄杖走向月下的山路。别人看他拥有一切，只有他知道那些整齐的杯子并没有填满内心。他需要从[[abstract]]的理想高处回到具体感受，也要警惕用[[abstraction]]逃避真实的问题。他决定[[retract]]曾说过“我会一直留下”的承诺——不是辜负谁，而是先对自己诚实。一段[[seclusion]]让他学会[[independent]]地站立，也懂得真正的[[independence]]不是不需要任何人，而是能自己选择要走向哪里。"
+  },
+  {
+    "id": "cups-09", "order": 44, "name": "圣杯九", "nameEn": "Nine of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "9",
+    "image": "assets/tarot/rws/cups-09.webp",
+    "alt": "圣杯九：坐在九只金杯前满意抱臂的人",
+    "upright": { "keywords": ["满足", "心愿达成", "慷慨分享"], "text": "他坐在九只金杯前，满意地抱着手臂。享受成果，也记得把杯子递给别人。" },
+    "reversed": { "keywords": ["贪得无厌", "表面满足", "内心空虚"], "text": "外在都有了，心里仍空；问问自己真正想被什么填满。" },
+    "reading": "圣杯九中的人坐在红布帘前，九只金杯排成半圆，脸上带着满足的笑。一路走来的[[gratitude]]让他懂得，真正的丰盛不是把所有的好都关在门里，而是愿意[[include]]更多人进来分享；被[[inclusion]]接纳的人也会记得这份慷慨。他当然愿意[[gratify]]自己的心愿，但不会把“拥有”当成唯一的安全感。他举杯时轻声说[[grateful]]，因为知道自己已经够幸运，而幸运最好的用途，是让更多人也觉得今天值得。"
+  },
+  {
+    "id": "cups-10", "order": 45, "name": "圣杯十", "nameEn": "Ten of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "10",
+    "image": "assets/tarot/rws/cups-10.webp",
+    "alt": "圣杯十：彩虹下举手欢庆的一家人",
+    "upright": { "keywords": ["家庭和睦", "共同体的幸福", "归属"], "text": "十只杯子排成彩虹，一家人与邻里在草地上举手欢庆。圆满是由日常的理解拼出来的。" },
+    "reversed": { "keywords": ["表面和谐", "家庭疏离", "缺乏沟通"], "text": "照片里都在笑，却没有人说真话；真正的和睦从沟通开始。" },
+    "reading": "圣杯十上，一对伴侣与孩子们在绿地上举手，十只金杯弯成一道彩虹。又到一年[[anniversary]]，他们把[[communal]]的院子打扫干净，请来邻里与整个[[community]]。幸福不靠摆拍，而靠愿意坐下来[[communicate]]：把误会说开，把需要讲清，[[communication]]不是争输赢，而是让彼此知道“我还在这里”。一个家如此，一个共同体也如此；愿意听的人多了，彩虹才留得住。"
+  },
+  {
+    "id": "cups-page", "order": 46, "name": "圣杯侍从", "nameEn": "Page of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "page",
+    "image": "assets/tarot/rws/cups-page.webp",
+    "alt": "圣杯侍从：杯中探出一条小鱼",
+    "upright": { "keywords": ["情感讯息", "童心", "灵感"], "text": "一条鱼从杯子里探出头，向年轻人问好。别急着说这不合常理。" },
+    "reversed": { "keywords": ["情绪化", "沉溺幻想", "逃避现实"], "text": "把每阵情绪都当大事，容易把自己困在戏里；笑一笑，再回来。" },
+    "reading": "圣杯侍从捧着杯子，杯里探出一条小鱼，像递来一句出乎意料的问候。那一刻的[[sensation]]很新鲜，甚至有点[[sensational]]，让他忍不住笑出声来。他不会把生活里的奇想都赶走——愿意[[amuse]]自己，也愿意把这点[[amusement]]送给别人。情感的讯息有时就像这条鱼，不解释来意，只提醒他：心还会被小小的事打动。"
+  },
+  {
+    "id": "cups-knight", "order": 47, "name": "圣杯骑士", "nameEn": "Knight of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "knight",
+    "image": "assets/tarot/rws/cups-knight.webp",
+    "alt": "圣杯骑士：白马缓行、手捧金杯的骑士",
+    "upright": { "keywords": ["浪漫邀请", "跟随内心", "温柔的行动"], "text": "骑士端着圣杯缓缓前行，不像去打仗，更像去赴一场约会。" },
+    "reversed": { "keywords": ["空头承诺", "情绪化", "不切实际"], "text": "话说得很好听，行动却总慢半拍；看一个人，要看他最终做了什么。" },
+    "reading": "圣杯骑士骑着白马，手捧金杯，走得不急。他相信温柔可以[[persuade]]人：真正的[[persuasion]]不是说得天花乱坠，而是让对方感到自己被认真对待。他也愿意听听反对的声音，让朋友[[dissuade]]自己一时兴起的决定。浪漫不是没有现实感，而是把内心最柔软的部分，用可靠的方式送到对方手上。"
+  },
+  {
+    "id": "cups-queen", "order": 48, "name": "圣杯王后", "nameEn": "Queen of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "queen",
+    "image": "assets/tarot/rws/cups-queen.webp",
+    "alt": "圣杯王后：水边宝座上凝视圣杯的女子",
+    "upright": { "keywords": ["共情", "情绪成熟", "直觉"], "text": "她坐在水边的宝座上，低头凝视手中的圣杯。能感受别人，也能安放自己。" },
+    "reversed": { "keywords": ["情绪淹没", "讨好", "界限模糊"], "text": "替所有人难过，却忘了自己也需要边界；先照顾自己的杯子。" },
+    "reading": "圣杯王后坐在海边的石座上，手中的杯子合得严严实实。她允许[[sentiment]]流动，却不被它带走；她听得见别人没说出口的话，也知道一个[[sensible]]的决定不能只靠一时心软。她愿意共情，但不替所有人承担命运——先把自己的杯子端稳，才有力气把水递给别人。"
+  },
+  {
+    "id": "cups-king", "order": 49, "name": "圣杯国王", "nameEn": "King of Cups",
+    "arcana": "minor", "suit": "cups", "rank": "king",
+    "image": "assets/tarot/rws/cups-king.webp",
+    "alt": "圣杯国王：波涛中的宝座上稳坐的君主",
+    "upright": { "keywords": ["情绪掌控", "宽容", "成熟的爱"], "text": "他坐在波涛中的宝座上，海水翻涌，他却稳稳端着杯子。" },
+    "reversed": { "keywords": ["压抑情绪", "情绪操控", "冷漠"], "text": "看起来风平浪静，心里却暗潮汹涌；表达脆弱，不是失去力量。" },
+    "reading": "圣杯国王坐在浪涛围绕的王座上，手里端着酒杯，目光平静。面对情绪的潮水，他能[[fluent]]地表达感受，这种[[fluency]]不是天生，而是一次次练习后的从容。他让身边的人感到[[comfortable]]，因为他懂得[[except]]每个人都会有失态的时候，也允许自己成为那个[[exception]]——不需要永远完美。真正的成熟，是能稳稳坐在自己的情绪旁边。"
+  }
+]

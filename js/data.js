@@ -1,66 +1,83 @@
 /* ============================================================
- * 单词神殿 · 数据注册表
- * 所有 batch 数据文件通过 window.VOCAB.register({...}) 注册内容,
- * 全部加载完后由启动脚本调用 VOCAB.finalize() 构建索引与一致性检查。
+ * 单词神殿 · 词库与塔罗牌注册表
+ * 数据来自 data/deck-data.js(window.TAROT_SEED,由 tools/build-deck.js 生成)。
+ * VOCAB 只管词与词根组;TAROT 管 78 张牌与牌阵。没有“故事”这层。
  * ============================================================ */
-window.VOCAB = (function () {
+(function () {
   'use strict';
-  const stories = [];
-  const words = {};
-  const storyById = {};
-  const _seenS = {};
-  const _seenW = {};
+  const seed = window.TAROT_SEED || { cards: [], words: {}, rootGroups: [], spreads: [] };
 
-  function register(batch) {
-    (batch.stories || []).forEach(function (s) {
-      if (!s || !s.id || !s.title || !s.text) { console.warn('[VOCAB] 故事字段不全:', s && s.id); return; }
-      if (_seenS[s.id]) { console.warn('[VOCAB] 重复故事 id:', s.id); return; }
-      _seenS[s.id] = 1;
-      if (typeof s.order !== 'number') s.order = stories.length;
-      stories.push(s);
-      storyById[s.id] = s;
-    });
-    (batch.words || []).forEach(function (w) {
-      if (!w || !w.id || !w.w || !w.mean) { console.warn('[VOCAB] 词条字段不全:', w && w.id); return; }
-      if (_seenW[w.id]) { console.warn('[VOCAB] 重复单词 id:', w.id); return; }
-      _seenW[w.id] = 1;
-      words[w.id] = w;
-    });
-  }
+  const words = seed.words || {};
+  const cards = (seed.cards || []).slice().sort(function (a, b) { return a.order - b.order; });
+  const rootGroups = seed.rootGroups || [];
+  const spreads = seed.spreads || [];
 
-  /* 派生 story.wordIds = 正文 [[标记]] ∪ 词条 storyId 归属,并做一致性检查 */
+  const cardById = {};
+  const rootById = {};
+  const spreadById = {};
+  const wordsByCard = {};
+  const wordsByRoot = {};
+
+  cards.forEach(function (c) {
+    cardById[c.id] = c;
+    wordsByCard[c.id] = [];
+  });
+  rootGroups.forEach(function (g) {
+    rootById[g.id] = g;
+    wordsByRoot[g.id] = [];
+  });
+
+  Object.keys(words).forEach(function (id) {
+    const w = words[id];
+    if (wordsByCard[w.cardId]) wordsByCard[w.cardId].push(id);
+    if (wordsByRoot[w.rootGroup]) wordsByRoot[w.rootGroup].push(id);
+  });
+
+  spreads.forEach(function (s) { spreadById[s.id] = s; });
+
+  const SUIT_NAME = { wands: '权杖', cups: '圣杯', swords: '宝剑', pentacles: '星币' };
+  const RANK_NAME = {
+    ace: '首牌', 2: '二', 3: '三', 4: '四', 5: '五', 6: '六', 7: '七', 8: '八', 9: '九', 10: '十',
+    page: '侍从', knight: '骑士', queen: '王后', king: '国王'
+  };
+  const SUIT_ORDER = ['wands', 'cups', 'swords', 'pentacles'];
+
+  let done = false;
   function finalize() {
-    const re = /\[\[([a-z0-9-]+)(?:\|[^\]]*)?\]\]/g;
-    stories.forEach(function (s) {
-      const set = {};
-      let m;
-      re.lastIndex = 0;
-      while ((m = re.exec(s.text || ''))) set[m[1]] = 1;
-      s._markers = set;
-      s.wordIds = Object.keys(set);
+    if (done) return;
+    done = true;
+    /* 以词条 cardId 为准;牌义文标记顺序决定展示顺序,缺失的再补到末尾。 */
+    cards.forEach(function (c) {
+      const fromSeed = (c.wordIds || []).filter(function (id) { return words[id] && words[id].cardId === c.id; });
+      const extra = (wordsByCard[c.id] || []).filter(function (id) { return fromSeed.indexOf(id) < 0; });
+      c.wordIds = fromSeed.concat(extra);
+      if (!c.wordIds.length) console.warn('[DECK] 牌没有词:', c.id);
     });
-    Object.keys(words).forEach(function (id) {
-      const w = words[id];
-      const st = storyById[w.storyId];
-      if (!st) { console.warn('[VOCAB] 孤儿词条(无所属故事):', id); return; }
-      if (!st._markers[id]) { st._markers[id] = 1; st.wordIds.push(id); }
+    rootGroups.forEach(function (g) {
+      g.wordIds = (wordsByRoot[g.id] || []).slice();
     });
-    let missing = 0;
-    stories.forEach(function (s) {
-      s.wordIds.forEach(function (id) {
-        if (!words[id]) { console.warn('[VOCAB] 正文标记无对应词条:', s.id, '->', id); missing++; }
-      });
-      s.wordIds.sort();
-    });
-    stories.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
-    console.info('[VOCAB] 数据就绪: ' + stories.length + ' 个故事 / ' + Object.keys(words).length + ' 个单词' +
-      (missing ? '(⚠ ' + missing + ' 个正文标记缺词条)' : ''));
+    console.info('[DECK] 数据就绪: ' + cards.length + ' 张牌 / ' +
+      Object.keys(words).length + ' 个词 / ' + rootGroups.length + ' 个词根组');
   }
 
-  function wordsOf(storyId) {
-    const st = storyById[storyId];
-    return st ? st.wordIds.map(function (id) { return words[id]; }).filter(Boolean) : [];
-  }
+  window.VOCAB = {
+    words: words,
+    rootGroups: rootGroups,
+    rootById: rootById,
+    finalize: finalize,
+    wordsOfCard: function (cardId) { return (wordsByCard[cardId] || []).map(function (id) { return words[id]; }).filter(Boolean); },
+    wordsOfRoot: function (rootId) { return (wordsByRoot[rootId] || []).map(function (id) { return words[id]; }).filter(Boolean); }
+  };
 
-  return { register: register, finalize: finalize, stories: stories, storyById: storyById, words: words, wordsOf: wordsOf };
+  window.TAROT = {
+    cards: cards,
+    cardById: cardById,
+    spreads: spreads,
+    spreadById: spreadById,
+    suitName: SUIT_NAME,
+    rankName: RANK_NAME,
+    suitOrder: SUIT_ORDER,
+    finalize: finalize,
+    cardWords: function (cardId) { return (wordsByCard[cardId] || []).map(function (id) { return words[id]; }).filter(Boolean); }
+  };
 })();

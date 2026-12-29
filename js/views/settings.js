@@ -62,7 +62,7 @@ window.VIEWS.settings = {
       '</div>' +
 
       '<div class="panel" style="margin-bottom:14px"><div class="panel-title">' + UI.icon('info') + '数据备份</div>' +
-      '<div class="set-row"><div class="sr-label"><b>导出备份</b><span>学习进度保存为 JSON 文件,建议每周备份一次</span></div>' +
+      '<div class="set-row"><div class="sr-label"><b>导出备份</b><span>学习进度、牌阵记录等保存为 JSON 文件,建议每周备份一次</span></div>' +
       '<button class="btn" id="bk-out">' + UI.icon('arrow-right') + ' 导出</button></div>' +
       '<div class="set-row"><div class="sr-label"><b>导入备份</b><span>用备份文件恢复进度(覆盖当前)</span></div>' +
       '<button class="btn" id="bk-in">' + UI.icon('arrow-left') + ' 导入</button>' +
@@ -73,10 +73,11 @@ window.VIEWS.settings = {
 
       '<div class="panel"><div class="panel-title">' + UI.icon('book') + '使用说明</div>' +
       '<div style="font-size:13px;color:var(--ink-dim);line-height:2">' +
-      '建议节奏:先读故事 → 学本族新词 → 按时到「复习」中心清空到期词。<br>' +
+      '建议节奏:先到牌桌抽今日运势五牌阵 → 五张全部翻开 → 顺着图注读牌义原文，句中的高亮词就是今天圈出的词 → 开始本轮修习;修习页随时可以做到期复习、学新词和自由练习。<br>' +
       '卡片快捷键:空格翻面,1 = 不认识,2 = 模糊,3 = 认识;测验:1-4 选项,Enter 下一题。<br>' +
       '评分会驱动艾宾浩斯复习间隔:认识 → 间隔变长;模糊 → 明天再见;不认识 → 当天重现并重置。<br>' +
-      '数据保存在本机浏览器 localStorage,清除浏览器记录会丢进度;开启「云同步」后电脑手机自动同步,建议仍定期导出备份。</div></div>';
+      '词库是 473 个六级核心词,分布在 78 张塔罗牌上;牌面点亮由真实掌握进度计算,词库与全部功能免费,没有付费抽卡。<br>' +
+      '数据保存在本机浏览器 localStorage,清除浏览器记录会丢进度;牌阵记录只存本机,可随备份导出。开启「云同步」后单词进度会同步,建议仍定期导出备份。</div></div>';
 
     /* ---------- 学习偏好事件 ---------- */
     el.querySelector('#set-new').onchange = function () { Store.setSetting('newPerDay', +this.value); UI.toast('已保存'); };
@@ -226,7 +227,7 @@ window.VIEWS.settings = {
     el.querySelector('#bk-reset').onclick = function () {
       UI.confirmModal('清空全部学习数据?', '所有进度、打卡、统计将删除且无法恢复(词库不受影响)。', function () {
         Store.resetAll();
-        location.hash = '#/home';
+        location.hash = '#/table';
         UI.toast('已清空');
         window.VIEWS.settings.render();
       });

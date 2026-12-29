@@ -55,7 +55,7 @@ window.Cloud = (function () {
     try {
       if (document.body.classList.contains('in-session')) return;
       const h = location.hash || '#/home';
-      if (h.indexOf('#/settings') === 0 || h.indexOf('#/story/') === 0) return;
+      if (h.indexOf('#/settings') === 0 || h.indexOf('#/table') === 0 || h.indexOf('#/deck/') === 0) return;
       if (window.handleRoute) window.handleRoute();
     } catch (e) {}
   }

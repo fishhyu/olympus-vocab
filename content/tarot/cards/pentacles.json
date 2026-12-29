@@ -1,0 +1,128 @@
+[
+  {
+    "id": "pentacles-01", "order": 64, "name": "星币首牌", "nameEn": "Ace of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "ace",
+    "image": "assets/tarot/rws/pentacles-01.webp",
+    "alt": "星币首牌：云中托起金币的手与花园拱门",
+    "upright": { "keywords": ["新的机会", "第一枚金币", "种子"], "text": "云中伸出一只手，托着一枚金币，花园门后有一条山路。先收下机会，再谈怎么走。" },
+    "reversed": { "keywords": ["机会流失", "过度守财", "错过种子"], "text": "只想等更好的，结果错过眼前的种子；先种下一枚金币。" },
+    "reading": "云中伸出一只手，递来一枚金币，花园的拱门外通向远山。机会送到面前时，先伸手接住，记得收好那张[[receipt]]，也认真对待每一次面试或初次见面的[[reception]]。想开始一项计划，可以先存下一笔[[deposit]]，不必等自己变得[[affluent]]才开始。金币不是幸运符，它是一颗要种进土里的种子。"
+  },
+  {
+    "id": "pentacles-02", "order": 65, "name": "星币二", "nameEn": "Two of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "2",
+    "image": "assets/tarot/rws/pentacles-02.webp",
+    "alt": "星币二：用无限符号绸带抛接两枚金币的人",
+    "upright": { "keywords": ["平衡", "周转", "随机应变"], "text": "一个人用无限符号的绸带抛接两枚金币，身后是起伏的海浪。稳住节奏，比抓住每一下更重要。" },
+    "reversed": { "keywords": ["入不敷出", "忙乱失衡", "顾此失彼"], "text": "同时接太多事，就容易掉球；删掉一项，先让呼吸回来。" },
+    "reading": "两枚金币被一条无限形的绸带连在一起，人在起伏的海面前保持平衡。生活里没有永远稳定的[[currency]]，收入与精力都会[[fluctuate]]；他要不断[[evaluate]]风险与回报，分清什么才是时间与心力的[[equivalent]]。真正的平衡不是纹丝不动，而是掉下去之前，已经调整好了手腕。"
+  },
+  {
+    "id": "pentacles-03", "order": 66, "name": "星币三", "nameEn": "Three of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "3",
+    "image": "assets/tarot/rws/pentacles-03.webp",
+    "alt": "星币三：教堂拱门下商量的工匠与同伴",
+    "upright": { "keywords": ["协作", "技艺", "各司其职"], "text": "工匠站在教堂的拱门上，修士与建筑师拿着图纸商量。好作品来自彼此听得懂的专业。" },
+    "reversed": { "keywords": ["各自为政", "配合失衡", "沟通不畅"], "text": "不是把活丢给别人，而是把话说清楚；别让团队只剩下一个人在忙。" },
+    "reading": "三枚金币镶在教堂的石拱上，工匠站在高处，旁边的人拿着图纸与他商量。一项工程从来不是一个人的作品：有人[[collaborate]]，才有真正的[[collaboration]]；愿意[[cooperate]]，[[cooperation]]才会发生。每个人贡献一块专长，像一家[[cooperative]]的成员那样彼此补位，难点才会变成杰作。"
+  },
+  {
+    "id": "pentacles-04", "order": 67, "name": "星币四", "nameEn": "Four of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "4",
+    "image": "assets/tarot/rws/pentacles-04.webp",
+    "alt": "星币四：紧抱金币、头顶与脚下各踩金币的人",
+    "upright": { "keywords": ["守成", "掌控", "安全感"], "text": "他抱紧一枚金币，脚下踩着两枚，头顶还顶着一枚。守得越紧，手就越难伸出去。" },
+    "reversed": { "keywords": ["吝啬", "害怕失去", "过度控制"], "text": "把一切都锁进保险箱，也把机会锁在门外；松一松手。" },
+    "reading": "星币四中的人紧抱一枚金币，脚踩两枚，头顶还顶着一枚，身后是城市。他需要一份明确的[[contract]]来获得安全感，也警惕生活被一次次的[[contraction]]越缩越小。他能[[contain]]住风险，把重要的东西放进最结实的[[container]]，却不愿做囤积的守财奴。他知道[[retain]]所需要的，不只是抓住，更是分辨什么值得留下来。"
+  },
+  {
+    "id": "pentacles-05", "order": 68, "name": "星币五", "nameEn": "Five of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "5",
+    "image": "assets/tarot/rws/pentacles-05.webp",
+    "alt": "星币五：风雪中走过教堂彩窗的两个人",
+    "upright": { "keywords": ["匮乏", "困顿", "被排除在外"], "text": "两个人在风雪中走过教堂彩窗，窗里透出暖光。困难的时候，别羞于抬头。" },
+    "reversed": { "keywords": ["走出困境", "接受帮助", "重新开始"], "text": "省吃俭用不等于否定自己；先找出真正能改变处境的那一步。" },
+    "reading": "星币五上，两个人顶着风雪走过教堂的彩窗，窗内有温暖的灯光。有时困境来自一笔[[expensive]]的意外开销，[[expense]]压得人喘不过气；每天的[[expenditure]]都已精打细算，仍看不到余量，会让人想把最后一点力气也[[expend]]在焦虑上。请抬头看看那扇窗：帮助并不等于失败，接受援手是走出风雪的一部分。"
+  },
+  {
+    "id": "pentacles-06", "order": 69, "name": "星币六", "nameEn": "Six of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "6",
+    "image": "assets/tarot/rws/pentacles-06.webp",
+    "alt": "星币六：一手托天平、一手施与金币的商人",
+    "upright": { "keywords": ["给予与接受", "公平", "慷慨"], "text": "商人一手施舍金币，一手拿着天平。给予不是居高临下，而是让天平回到平衡。" },
+    "reversed": { "keywords": ["有条件的善意", "亏欠感", "施舍式关系"], "text": "给出去的东西若总在等回报，便成了债；问清楚对方真正需要什么。" },
+    "reading": "星币六中，一位商人一手托着天平，一手把金币递给跪着的两个人。给予不是把多余的东西丢出去：他想[[compensate]]对方失去的时间，也明白一份合理的[[compensation]]能让人重新站稳。他付出的是[[valuable]]的资源，却也在提醒自己：对方真正的[[value]]不由金币数量决定。天平两端都保持尊严，善意才不会变成债。"
+  },
+  {
+    "id": "pentacles-07", "order": 70, "name": "星币七", "nameEn": "Seven of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "7",
+    "image": "assets/tarot/rws/pentacles-07.webp",
+    "alt": "星币七：拄着锄头看藤蔓的年轻人",
+    "upright": { "keywords": ["耐心", "等待收成", "复盘投入"], "text": "农夫拄着锄头，看着已经长叶的藤蔓。收成尚未到来，不代表努力白费。" },
+    "reversed": { "keywords": ["急功近利", "半途而废", "投入错位"], "text": "种下种子就想立刻摘果，只会把叶子也拔掉；先检查方法，再给时间一点时间。" },
+    "reading": "星币七中，年轻人把下巴靠在锄头上，看着藤蔓上零星的金币。他付出了很多，收获却还没到；想走下去，需要[[continue]]照料，而不是在中途改来改去。成长常是[[continuous]]的细流，不是一次爆发；想[[sustain]]一件事，就要找到能长期[[sustainable]]的节奏。他蹲下来看看土，又给藤蔓浇了一次水。"
+  },
+  {
+    "id": "pentacles-08", "order": 71, "name": "星币八", "nameEn": "Eight of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "8",
+    "image": "assets/tarot/rws/pentacles-08.webp",
+    "alt": "星币八：工匠坐在木凳上雕刻金币",
+    "upright": { "keywords": ["工匠精神", "专注练习", "精进"], "text": "工匠一枚一枚雕刻金币，每完成一枚就挂到木桩上。熟练不是天赋，是重复里的专注。" },
+    "reversed": { "keywords": ["机械重复", "工作倦怠", "只顾数量"], "text": "只顾完成数量，忘了为什么做；停下检查方法，再决定是否继续。" },
+    "reading": "星币八的工匠坐在木凳上，一枚一枚地雕刻金币。田里的[[tractor]]能翻土，车间的[[laboratory]]能试验，但手艺最终还得靠反复练习。他学会从一堆材料中[[extract]]最关键的部分，记下每次[[extraction]]的损耗，再把多余的步骤[[subtract]]掉。有时他需要[[assist]]别人，也接受别人的[[assistance]]；一位好[[assistant]]让协作更顺，而真正的[[consistent]]来于每天准时坐到工作台前。他懂得工作[[consist]]在重复与修正之间，而不是在灵感里。"
+  },
+  {
+    "id": "pentacles-09", "order": 72, "name": "星币九", "nameEn": "Nine of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "9",
+    "image": "assets/tarot/rws/pentacles-09.webp",
+    "alt": "星币九：葡萄园里手臂停着猎鹰的女子",
+    "upright": { "keywords": ["自足", "优雅", "独立生活"], "text": "她站在结满葡萄的庄园里，衣袖上停着一只猎鹰。安全感来自自己能够照顾自己。" },
+    "reversed": { "keywords": ["过度工作", "以外物证明自己", "孤立"], "text": "拥有很多，却总觉得不够；问问自己真正想守住的是什么。" },
+    "reading": "星币九中，身着长袍的女子站在葡萄园里，手上停着一只戴帽的猎鹰。她靠自己的双手[[obtain]]了安身之地，也享受作为[[tenant]]把住处打理成家的自由。她认真阅读账目，也愿意请[[auditor]]帮忙核对；对未来的[[pension]]有准备，才不会把今天的从容押在运气上。她对拥有的东西感到[[content]]，不再用更多的买到暂时的安心。"
+  },
+  {
+    "id": "pentacles-10", "order": 73, "name": "星币十", "nameEn": "Ten of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "10",
+    "image": "assets/tarot/rws/pentacles-10.webp",
+    "alt": "星币十：拱门下三代同堂的大家庭",
+    "upright": { "keywords": ["传承", "家族", "长期安稳"], "text": "白发老人坐在拱门下，年轻一代与狗在身旁。真正的财富，是能传到下一代的东西。" },
+    "reversed": { "keywords": ["家庭矛盾", "短视", "传承断裂"], "text": "只盯着一代的得失，容易把更重要的东西弄丢；把话说开，把规则留下。" },
+    "reading": "星币十的拱门下，三代人同处一院，老者的长袍上缀满葡萄藤。家人们聚在一起，为一次值得记住的日子举行[[commemoration]]；他们[[commemorate]]的不只是财富，还有那些在困难时托住彼此的选择。院子里立起一块小小的[[memorial]]，提醒每一代人都曾受过谁的恩。真正的富足，是让下一代[[generation]]站在你的肩膀上，而不必重复你的辛苦。"
+  },
+  {
+    "id": "pentacles-page", "order": 74, "name": "星币侍从", "nameEn": "Page of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "page",
+    "image": "assets/tarot/rws/pentacles-page.webp",
+    "alt": "星币侍从：站在草地上端详金币的年轻人",
+    "upright": { "keywords": ["学习起点", "踏实", "好奇心"], "text": "年轻人举起一枚金币，认真端详。把一件小事学透，比浅尝十件事更有力量。" },
+    "reversed": { "keywords": ["拖延", "眼高手低", "分心"], "text": "计划写得漂亮却不开始；先学完今天这一页。" },
+    "reading": "星币侍从站在草地上，双手托起一枚金币，像在端详一枚刚拿到的硬币。他为自己排了一份扎实的[[curriculum]]，每天[[memorize]]一点点，不贪多求快。遇到重点，他写成一页简短的[[memo]]；需要正式提交时，再整理成完整的[[memorandum]]。知识不是一口气吞下的，而是这样一枚一枚攒起来的。"
+  },
+  {
+    "id": "pentacles-knight", "order": 75, "name": "星币骑士", "nameEn": "Knight of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "knight",
+    "image": "assets/tarot/rws/pentacles-knight.webp",
+    "alt": "星币骑士：停在耕地旁、手托金币的黑马骑士",
+    "upright": { "keywords": ["稳健", "勤恳", "按部就班"], "text": "骑士骑着一匹黑马，停在刚犁过的田边，手里托着金币。他不快，但从不停下。" },
+    "reversed": { "keywords": ["固执", "机械重复", "毫无进展"], "text": "每天都很忙，却没有靠近目标；停下来检查方向，比硬撑更重要。" },
+    "reading": "星币骑士骑在沉默的黑马上，停在刚翻过的田边。他相信可靠的[[labor]]，也尊重每一位[[laborer]]；机器需要有人[[operate]]，一套成熟的[[operation]]背后，是无数[[operator]]的默契。他不追求一时的漂亮，而是持续[[maintain]]；定期的[[maintenance]]让田地和日子都不至于荒掉。慢没有关系，只要每一步都踩实。"
+  },
+  {
+    "id": "pentacles-queen", "order": 76, "name": "星币王后", "nameEn": "Queen of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "queen",
+    "image": "assets/tarot/rws/pentacles-queen.webp",
+    "alt": "星币王后：花园宝座上抱着金币的女子",
+    "upright": { "keywords": ["照顾日常", "务实", "温暖"], "text": "她坐在开满花的宝座上，怀里抱着一枚金币，脚边有兔子。把日子过好，本身就是一种能力。" },
+    "reversed": { "keywords": ["过度操劳", "忽略自己", "琐事缠身"], "text": "把所有人的需要都安排好，却忘了自己；家务不是一个人的义务。" },
+    "reading": "星币王后坐在开满玫瑰的宝座上，怀里抱着一枚金币，脚边卧着白兔。她懂得照顾生活最具体的一面：餐桌上有一盘清爽的[[salad]]，需要补液时知道[[saline]]怎么用，炖菜时调一小碗[[sauce]]，煎几片[[sausage]]；洗衣机旁的[[laundry]]还没有叠，[[lavatory]]的镜子也刚擦过。她把这些琐事做成了安稳的底色，却提醒自己：照顾别人之前，也要给自己留一杯热茶。"
+  },
+  {
+    "id": "pentacles-king", "order": 77, "name": "星币国王", "nameEn": "King of Pentacles",
+    "arcana": "minor", "suit": "pentacles", "rank": "king",
+    "image": "assets/tarot/rws/pentacles-king.webp",
+    "alt": "星币国王：葡萄藤与公牛装饰王座上的君主",
+    "upright": { "keywords": ["稳健的财富", "责任", "长期建设"], "text": "他坐在葡萄藤与公牛装饰的王座上，手里握着权杖与金币。真正的富足，是让整座城都过得更好。" },
+    "reversed": { "keywords": ["贪财", "短视", "以钱衡量一切"], "text": "只看账面数字，容易忘了钱本来是为了生活；把资源用在能长久的地方。" },
+    "reading": "星币国王坐在缀满葡萄与公牛的宝座上，手中托着金币。他关心每个人的[[salary]]是否准时发放，也参与[[municipal]]的预算讨论，希望[[municipality]]把钱花在真正需要的地方。他看着[[urban]]的边界一圈圈向外延伸，明白[[urbanization]]不只是盖楼，更是让人有干净的水、可靠的路和能维持生活的收入。对他来说，金币不是终点，而是一份用来托住众人的责任。"
+  }
+]

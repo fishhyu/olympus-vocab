@@ -2,24 +2,30 @@
  * 单词神殿 · 主题层:配色、字体、星空背景、希腊装饰
  * ============================================================ */
 :root {
-  --bg-0: #0a0e1c;
-  --bg-1: #101628;
-  --bg-2: #1a2238;
-  --bg-3: #232e4e;
-  --gold: #d4af37;
-  --gold-bright: #f0d078;
-  --gold-dim: #8a742e;
-  --gold-faint: rgba(212, 175, 55, .14);
-  --ink: #e8e4d8;
-  --ink-dim: #9aa3b8;
-  --ink-faint: #5c6680;
-  --ok: #4fae6b;
-  --ok-faint: rgba(79, 174, 107, .16);
-  --fail: #c95a5a;
-  --fail-faint: rgba(201, 90, 90, .16);
-  --fuzzy: #d4af37;
-  --fuzzy-faint: rgba(212, 175, 55, .16);
-  --font-en: Georgia, Cambria, "Times New Roman", serif;
+  --bg-0: #070911;
+  --bg-1: #0e1222;
+  --bg-2: #171b31;
+  --bg-3: #252a49;
+  --gold: #d1a94a;
+  --gold-bright: #f3d58a;
+  --gold-dim: #8a6f33;
+  --gold-faint: rgba(209, 169, 74, .13);
+  --ink: #ece4d2;
+  --ink-dim: #a9a7b6;
+  --ink-faint: #6c6a80;
+  --ok: #62a877;
+  --ok-faint: rgba(98, 168, 119, .16);
+  --fail: #cf6464;
+  --fail-faint: rgba(207, 100, 100, .16);
+  --fuzzy: #d1a94a;
+  --fuzzy-faint: rgba(209, 169, 74, .16);
+  --oxblood: #5a1f2b;
+  --oxblood-deep: #2a0e15;
+  --felt: #0b1b22;
+  --felt-2: #0f252b;
+  --parchment: #f3e8d2;
+  --font-en: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
   --font-zh-title: "KaiTi", "STKaiti", "SimKai", Georgia, serif;
   --font-zh-body: "Microsoft YaHei", "PingFang SC", "SimSun", sans-serif;
   --radius: 10px;

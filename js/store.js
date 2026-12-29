@@ -4,7 +4,10 @@
  * ============================================================ */
 window.Store = (function () {
   'use strict';
-  const K = { words: 'oly.words', meta: 'oly.meta', settings: 'oly.settings', session: 'oly.session' };
+  const K = {
+    words: 'oly.words', meta: 'oly.meta', settings: 'oly.settings', session: 'oly.session',
+    device: 'oly.device', tarotActive: 'oly.tarot.active', tarotJournal: 'oly.tarot.journal', tarotDaily: 'oly.tarot.daily'
+  };
   const LEVELS = [0, 1, 2, 4, 7, 15, 30]; // 等级 L=0..6 对应的间隔天数
 
   let wordsP = {};   // 词进度 {id: {L, due, seen, ok, laps, first}}
@@ -72,7 +75,7 @@ window.Store = (function () {
     notifyCloud();
   }
 
-  /* 新词加入学习队列(故事页弹卡"加入学习") */
+  /* 新词加入学习队列(任意词卡弹窗"加入学习") */
   function enroll(id) {
     if (wordsP[id] || !VOCAB.words[id]) return false;
     wordsP[id] = { L: 0, due: today(), seen: 0, ok: 0, laps: 0, first: today(), t: Date.now() };
@@ -93,11 +96,11 @@ window.Store = (function () {
   function dueCount() { return dueList().length; }
   function newRemaining() { return Math.max(0, (settings.newPerDay || 0) - (meta.daily.newCount || 0)); }
 
-  /* 新词按故事顺序取(同族词一起学) */
+  /* 新词按牌库顺序取(愚者→世界,再到四花色) */
   function pickNew(n) {
     const out = [];
-    for (let i = 0; i < VOCAB.stories.length && out.length < n; i++) {
-      const ids = VOCAB.stories[i].wordIds;
+    for (let i = 0; i < TAROT.cards.length && out.length < n; i++) {
+      const ids = TAROT.cards[i].wordIds;
       for (let j = 0; j < ids.length && out.length < n; j++) {
         if (!wordsP[ids[j]]) out.push(ids[j]);
       }
@@ -123,8 +126,8 @@ window.Store = (function () {
     return p.L >= 5 ? 'mastered' : 'learning';
   }
 
-  function markRead(storyId) { meta.read[storyId] = today(); persistMeta(); notifyCloud(); }
-  function isRead(storyId) { return !!meta.read[storyId]; }
+  function markRead(id) { meta.read[id] = today(); persistMeta(); notifyCloud(); }
+  function isRead(id) { return !!meta.read[id]; }
 
   function setSetting(k, v) { settings[k] = v; persistSettings(); }
 
@@ -145,7 +148,12 @@ window.Store = (function () {
 
   /* ---------- 备份 ---------- */
   function exportAll() {
-    return JSON.stringify({ app: 'olympus-vocab', v: 1, ts: Date.now(), words: wordsP, meta: meta, settings: settings }, null, 2);
+    return JSON.stringify({
+      app: 'olympus-vocab', v: 2, ts: Date.now(), words: wordsP, meta: meta, settings: settings,
+      tarot: {
+        device: getDeviceId(), active: getActiveDraw(), journal: getJournal(), daily: getDaily()
+      }
+    }, null, 2);
   }
   function importAll(obj) {
     if (!obj || obj.app !== 'olympus-vocab' || !obj.words || !obj.meta) return false;
@@ -153,6 +161,12 @@ window.Store = (function () {
     meta = obj.meta;
     settings = Object.assign({}, DEFAULT_SETTINGS, obj.settings || {});
     persistWords(); persistMeta(); persistSettings();
+    if (obj.tarot && typeof obj.tarot === 'object') {
+      if (obj.tarot.active) save(K.tarotActive, obj.tarot.active);
+      if (Array.isArray(obj.tarot.journal)) save(K.tarotJournal, obj.tarot.journal.slice(0, 60));
+      if (obj.tarot.daily) save(K.tarotDaily, obj.tarot.daily);
+      if (obj.tarot.device) save(K.device, obj.tarot.device);
+    }
     notifyCloud();
     return true;
   }
@@ -161,6 +175,39 @@ window.Store = (function () {
     init();
     notifyCloud();
   }
+
+  /* ---------- 塔罗牌阵记录(本机,不进云同步) ---------- */
+  function randId() {
+    try {
+      const a = new Uint8Array(8);
+      crypto.getRandomValues(a);
+      return 'dev-' + Array.prototype.map.call(a, function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
+    } catch (e) {
+      return 'dev-' + Date.now().toString(36) + Math.floor(Math.random() * 1e9).toString(36);
+    }
+  }
+  function getDeviceId() {
+    let id = load(K.device, '');
+    if (!id) { id = randId(); save(K.device, id); }
+    return id;
+  }
+  function getActiveDraw() { const d = load(K.tarotActive, null); return d && typeof d === 'object' ? d : null; }
+  function saveActiveDraw(d) { save(K.tarotActive, d); }
+  function clearActiveDraw() { save(K.tarotActive, null); }
+  function getJournal() {
+    const j = load(K.tarotJournal, []);
+    return Array.isArray(j) ? j : [];
+  }
+  function addJournalEntry(entry) {
+    const j = getJournal();
+    if (entry && entry.id && j.some(function (e) { return e.id === entry.id; })) return j;
+    j.unshift(entry);
+    if (j.length > 60) j.length = 60;
+    save(K.tarotJournal, j);
+    return j;
+  }
+  function getDaily() { const d = load(K.tarotDaily, null); return d && typeof d === 'object' ? d : null; }
+  function setDaily(d) { save(K.tarotDaily, d); }
 
   /* ---------- 云同步:快照与合并 ---------- */
   function notifyCloud() {
@@ -261,6 +308,9 @@ window.Store = (function () {
     get settings() { return settings; }, setSetting: setSetting,
     get meta() { return meta; },
     stats: stats, exportAll: exportAll, importAll: importAll, resetAll: resetAll,
+    getDeviceId: getDeviceId, getActiveDraw: getActiveDraw, saveActiveDraw: saveActiveDraw,
+    clearActiveDraw: clearActiveDraw, getJournal: getJournal, addJournalEntry: addJournalEntry,
+    getDaily: getDaily, setDaily: setDaily,
     getSyncPayload: getSyncPayload, mergeRemote: mergeRemote
   };
 })();

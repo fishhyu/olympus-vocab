@@ -1,0 +1,128 @@
+[
+  {
+    "id": "swords-01", "order": 50, "name": "宝剑首牌", "nameEn": "Ace of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "ace",
+    "image": "assets/tarot/rws/swords-01.webp",
+    "alt": "宝剑首牌：云中握剑的手与王冠",
+    "upright": { "keywords": ["清晰", "真相", "突破迷雾"], "text": "一把剑从云中刺出，刺穿王冠。真正的清晰不是声音更大，而是终于看见问题的核心。" },
+    "reversed": { "keywords": ["思绪混乱", "言语伤人", "判断失准"], "text": "刀子一样的真话未必有用；先把事实想清楚，再决定怎么说。" },
+    "reading": "云中伸出一只手，紧握长剑，剑尖顶着王冠与橄榄枝。一个清晰的念头能把混乱切开：先把事情想完，再[[conclude]]；把过程写清楚，[[conclusion]]才不会变成武断。若发现自己伤了人，一句及时的[[apology]]比狡辩更有力量，愿意[[apologize]]并不丢脸。真话不一定要喊出来，但必须被听见；当一句关键的话在沉默里[[inaudible]]，再完整的[[audio]]记录也救不了关系，重要的[[audible]]答案要稳稳送到对方耳里。遇到难题，先别问“谁错了”，而是问“怎样才能[[solve]]”，找出可以执行的[[solution]]，再下一次真正的[[resolve]]；把决心写成一个个小[[resolution]]，剑才不会只是悬在空中。"
+  },
+  {
+    "id": "swords-02", "order": 51, "name": "宝剑二", "nameEn": "Two of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "2",
+    "image": "assets/tarot/rws/swords-02.webp",
+    "alt": "宝剑二：蒙眼交叉双剑、身后是海的人",
+    "upright": { "keywords": ["僵局", "回避选择", "蒙眼"], "text": "蒙着眼交叉双剑，海浪在身后翻涌。不选也是一种选择，只是把决定权交给时间。" },
+    "reversed": { "keywords": ["打破僵局", "面对真相", "摘下眼罩"], "text": "眼罩并不是保护，而是延迟；摘下它，哪怕答案不完美。" },
+    "reading": "宝剑二中的人蒙着眼，交叉双剑护在胸前，身后的海面暗流涌动。面对难以两全的问题，她本能地[[deflect]]话题，用沉默把冲突挡在门外。可真正的化解不是靠更大的盾牌，而是让自己保持[[flexible]]：愿意换一种说法、换一个时间、换一个角度。[[flexibility]]不是没有立场，而是给僵局留一条能够呼吸的缝。"
+  },
+  {
+    "id": "swords-03", "order": 52, "name": "宝剑三", "nameEn": "Three of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "3",
+    "image": "assets/tarot/rws/swords-03.webp",
+    "alt": "宝剑三：三把剑刺穿红心，乌云落雨",
+    "upright": { "keywords": ["心碎", "刺耳的真相", "悲伤"], "text": "三把剑刺穿红心，乌云与雨落下。痛是真实的，但它不是终点。" },
+    "reversed": { "keywords": ["伤口愈合", "释怀", "走出阴霾"], "text": "不必假装不痛，也不必永远停在雨里；让眼泪流完，再处理伤口。" },
+    "reading": "宝剑三上，三把剑穿过一颗红心，乌云压低了天空。一句突然的真相会[[disrupt]]原本的平静，让关系或计划出现[[disruption]]；有些话带着[[disruptive]]的锋利，说出口就再也收不回。被打断的计划需要重新解释，一次[[interrupt]]也会留下不悦的[[interruption]]。心痛不需要被立刻治好，先允许自己难过，再慢慢把剑拔出来：伤口被看见，才有愈合的可能。"
+  },
+  {
+    "id": "swords-04", "order": 53, "name": "宝剑四", "nameEn": "Four of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "4",
+    "image": "assets/tarot/rws/swords-04.webp",
+    "alt": "宝剑四：教堂里安睡的骑士与三把悬剑",
+    "upright": { "keywords": ["休息", "恢复", "暂停思考"], "text": "骑士躺在石棺上，三把剑悬在头顶，一把在脚下。暂停不是退缩，是恢复。" },
+    "reversed": { "keywords": ["疲惫过度", "无法休息", "重新上阵"], "text": "脑子里还在开会，身体却已经跟不上；先为自己按下暂停键。" },
+    "reading": "宝剑四中，骑士安睡在教堂里，三把剑挂在墙上，一把剑在身下。他需要一段[[temporary]]的退场，把生活的[[tempo]]放慢，让呼吸重新找到节拍。疲惫时不必强迫自己立刻想通，先让身体和思绪[[synchronize]]；这种[[synchronization]]不是偷懒，而是为了下一次出发更稳。休息不是空白，它是恢复的功课。"
+  },
+  {
+    "id": "swords-05", "order": 54, "name": "宝剑五", "nameEn": "Five of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "5",
+    "image": "assets/tarot/rws/swords-05.webp",
+    "alt": "宝剑五：抱剑者看着离去的同伴",
+    "upright": { "keywords": ["冲突", "空洞的胜利", "自利"], "text": "赢下所有人，却只剩下自己站在风里。有些胜利不值得庆祝。" },
+    "reversed": { "keywords": ["和解", "放下争斗", "承认错误"], "text": "不再需要证明谁对谁错；退出不是认输，是把力气留给更重要的事。" },
+    "reading": "宝剑五中的人抱着三把剑，回头看着失望离去的同伴。为了赢过[[opponent]]，他学会了[[oppose]]每一种意见，也习惯站到别人的[[opposite]]。可当[[opposition]]成为习惯，每一次讨论都会升级成[[controversy]]。他终于在空荡的战场上意识到：如果胜利只剩下自己，那把剑并没有保护什么。放下武器不是认输，而是不再把关系当作战场。"
+  },
+  {
+    "id": "swords-06", "order": 55, "name": "宝剑六", "nameEn": "Six of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "6",
+    "image": "assets/tarot/rws/swords-06.webp",
+    "alt": "宝剑六：船夫载人渡水，船头插着六把剑",
+    "upright": { "keywords": ["过渡", "离开动荡", "驶向平静"], "text": "船夫载着一家人渡过水面，六把剑插在船头。离开不是逃跑，是为了活下去。" },
+    "reversed": { "keywords": ["迟迟不走", "旧事缠身", "抗拒过渡"], "text": "明知道该离开，却总被旧情拉住；先迈上船，再谈忘不忘。" },
+    "reading": "宝剑六的船夫撑着长篙，载着披斗篷的人驶向对岸，六把剑立在船头。过去并未消失，但船需要一条新的[[avenue]]。他们时而用忙碌作[[diversion]]，把注意力从伤痛上移开；也会在岔路口[[divert]]航向，避开不必要的风暴。若有人愿意[[intervene]]，一次及时的[[intervention]]可能救下一整船人。水面辽阔，[[eventually]]，船会靠岸——悲伤不会立刻结束，但会换一片更安静的水。"
+  },
+  {
+    "id": "swords-07", "order": 56, "name": "宝剑七", "nameEn": "Seven of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "7",
+    "image": "assets/tarot/rws/swords-07.webp",
+    "alt": "宝剑七：抱走五把剑、回头张望的人",
+    "upright": { "keywords": ["欺骗", "隐瞒", "独自行动"], "text": "他抱着五把剑偷偷离开，留下两把。聪明可以拿来解决问题，也可以拿来伤害信任。" },
+    "reversed": { "keywords": ["坦白", "真相浮现", "重建信任"], "text": "谎言被拆穿不是结局，而是重新建立信任的起点；坦白比圆谎省力。" },
+    "reading": "宝剑七中的人抱走五把剑，回头张望，留下两把在营地。一次隐瞒看似方便：只要[[omit]]关键的一句，事情就能暂时按自己的想法走；可[[omission]]留下的空白，总会变成怀疑的入口。有人选择[[deceive]]，希望在半路[[intercept]]住真相；被利用的[[credulous]]信任一旦崩塌，就很难不在众人面前[[discredit]]对方。聪明不该用来偷走别人的安全感，坦白虽然更难，却让人睡得着。"
+  },
+  {
+    "id": "swords-08", "order": 57, "name": "宝剑八", "nameEn": "Eight of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "8",
+    "image": "assets/tarot/rws/swords-08.webp",
+    "alt": "宝剑八：蒙眼被缚、站在剑圈中的人",
+    "upright": { "keywords": ["受困", "自我设限", "无力感"], "text": "被蒙眼捆住的人站在泥地里，剑围成一圈。看起来无路可走，但脚边的空隙其实够大。" },
+    "reversed": { "keywords": ["解开束缚", "重新看见选择", "恢复主动"], "text": "困住你的不只是环境，还有“我不行”的念头；先松开第一根绳子。" },
+    "reading": "宝剑八中的人被蒙住眼，双手反绑，八把剑插在身旁。她觉得自己被困住了：害怕被群体[[exclude]]，于是先把自己关进[[exclusion]]的角落，只允许自己接受看似[[exclusive]]的标准。其实，别人一句“你不行”并不能[[preclude]]你尝试——除非你把它当成判决。剑与剑之间留着空隙，只要肯动一动，绳子没有想象中那么紧。"
+  },
+  {
+    "id": "swords-09", "order": 58, "name": "宝剑九", "nameEn": "Nine of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "9",
+    "image": "assets/tarot/rws/swords-09.webp",
+    "alt": "宝剑九：夜里坐在床上抱头的人",
+    "upright": { "keywords": ["焦虑", "失眠", "脑中的风暴"], "text": "夜里坐起来抱头的人，被九把剑悬在头顶。多数恐惧发生在尚未发生的事里。" },
+    "reversed": { "keywords": ["走出焦虑", "说出恐惧", "分清事实与想象"], "text": "把脑内的循环写下来，分清事实和想象；找人聊聊，比独自反刍有用。" },
+    "reading": "宝剑九中的人半夜坐在床上，双手捂脸，九把剑横在黑暗里。白天还能应付的事，一到夜里就成了反复出现的[[subject]]；越害怕，看法越[[subjective]]，仿佛所有可能的坏结果都在同时逼近。你开始[[suspect]]每个细节，连别人的沉默都成了[[suspicion]]的证据。焦虑不是预言，它只是提醒你：把担心说出口、写下来，分清事实与脑补，黑夜就会短一点。"
+  },
+  {
+    "id": "swords-10", "order": 59, "name": "宝剑十", "nameEn": "Ten of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "10",
+    "image": "assets/tarot/rws/swords-10.webp",
+    "alt": "宝剑十：倒在地上的人与天边的金光",
+    "upright": { "keywords": ["触底", "结束", "无法再糟"], "text": "十把剑插在背上，天边却已泛起金光。结束有时反而带来解脱。" },
+    "reversed": { "keywords": ["慢慢恢复", "拒绝再来一次", "新的一天"], "text": "黎明来了，别急着回到旧局；先让伤口结痂。" },
+    "reading": "宝剑十中的人倒在地上，十把剑插在背脊，天边却透出金色。把所有力气耗在错误的方向，最终可能走到[[bankrupt]]的地步；一段关系的[[bankruptcy]]，往往不是因为一次灾难，而是长期被[[corrupt]]的规则慢慢掏空。[[corruption]]让信任变质，[[pandemonium]]在崩塌那刻爆发，人被逼着看见自己如何一步步[[degenerate]]。最坏的事已经发生了；不必再补刀，也可以从“到此为止”重新开始。"
+  },
+  {
+    "id": "swords-page", "order": 60, "name": "宝剑侍从", "nameEn": "Page of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "page",
+    "image": "assets/tarot/rws/swords-page.webp",
+    "alt": "宝剑侍从：举剑站在风中的年轻人",
+    "upright": { "keywords": ["好奇", "观察", "求知"], "text": "年轻的侍从举剑站在风中，眼神机敏。世界很大，先学会看清，再急着判断。" },
+    "reversed": { "keywords": ["多疑", "窥探", "流言"], "text": "把观察变成监视，把疑问变成刺；有些话要先核实再传。" },
+    "reading": "宝剑侍从站在高地上，双手握剑，风吹起头发。他喜欢远远地观看一场[[spectacle]]，也愿意成为热闹外围的[[spectator]]；越是[[spectacular]]的场景，越容易变得[[conspicuous]]，也越需要问一句“这是真的吗”。世界像一束展开的[[spectrum]]，他试着[[elucidate]]其中的道理，用一张[[illustration]]把复杂的事[[illustrate]]清楚。对于[[translucent]]的表象，他不急着下结论，而是翻到另一面看看：好奇心是剑，也可能是灯。"
+  },
+  {
+    "id": "swords-knight", "order": 61, "name": "宝剑骑士", "nameEn": "Knight of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "knight",
+    "image": "assets/tarot/rws/swords-knight.webp",
+    "alt": "宝剑骑士：举剑策马逆风冲锋的骑士",
+    "upright": { "keywords": ["迅捷", "直言", "冲锋"], "text": "骑士举剑策马逆风而去，脑子比嘴更快。速度是优势，也可能伤人。" },
+    "reversed": { "keywords": ["鲁莽", "攻击性言辞", "横冲直撞"], "text": "先冲出去再找理由，容易把沟通变成战斗；停半拍再开口。" },
+    "reading": "宝剑骑士举剑策马，风把云都劈开了。他抓起[[microphone]]就能把观点[[emit]]出去，一个[[telephone]]就能把消息传遍整座城；他的[[phonetic]]吐字快而清楚，不留模糊地带。但太快的剑也容易误伤，他会[[dismiss]]还没听完的意见，只留下自己的回声。真正的清醒不是跑得最快，而是冲出去时还知道为什么。"
+  },
+  {
+    "id": "swords-queen", "order": 62, "name": "宝剑王后", "nameEn": "Queen of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "queen",
+    "image": "assets/tarot/rws/swords-queen.webp",
+    "alt": "宝剑王后：云端宝座上持剑伸手的女子",
+    "upright": { "keywords": ["清醒", "独立判断", "坦诚"], "text": "她坐在云端，一手执剑，一手向前伸出。真正的理性并不冷酷，它只是不回避。" },
+    "reversed": { "keywords": ["苛责", "冷漠", "话语伤人"], "text": "只讲道理不讲感受，会把对话变成审判；真话也可以有温度。" },
+    "reading": "宝剑王后坐在高空，左手向前，右手握剑，目光越过云层。她遇事先问“这合不合[[logic]]”，而不被声量带着走；一个[[logical]]的论证，能把纠缠的情绪慢慢梳开。她擅长用[[analogy]]把复杂的事讲明白，也愿意坐下来[[dialogue]]，听对方把话说完。她的锋利不是为了赢，而是为了不再靠猜测相处。"
+  },
+  {
+    "id": "swords-king", "order": 63, "name": "宝剑国王", "nameEn": "King of Swords",
+    "arcana": "minor", "suit": "swords", "rank": "king",
+    "image": "assets/tarot/rws/swords-king.webp",
+    "alt": "宝剑国王：高背石座上持剑的君主",
+    "upright": { "keywords": ["权威", "理性", "清晰的规则"], "text": "他坐在石座上，剑微微倾斜，像一篇写好序言的法典。真正的权威靠判断，不靠音量。" },
+    "reversed": { "keywords": ["滥用理性", "控制话语", "冷酷"], "text": "把别人的意见当成噪音，把自己的体系当成全部；留一点空间给未知。" },
+    "reading": "宝剑国王坐在高背石座上，手里的剑斜指向上。他习惯把道理讲成一篇完整的[[monologue]]，把所有论据一一列进[[catalogue]]，再整理成一套可执行的[[ideology]]。可每次开口不过是[[prologue]]，真正的结论要留给事实和听者。他提醒自己：会分析不等于永远正确，一把好剑的价值在于保护讨论，而不是结束讨论。"
+  }
+]

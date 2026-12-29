@@ -30,8 +30,8 @@ window.UI = (function () {
     return s === 'mastered' ? 'word-link mastered' : (s === 'learning' ? 'word-link known' : 'word-link');
   }
 
-  /* 故事正文渲染:转义 → [[id]] / [[id|显示]] 替换为生词按钮 */
-  function renderStoryText(text) {
+  /* 牌义正文渲染:转义 → [[id]] / [[id|显示]] 替换为生词按钮 */
+  function renderCardText(text) {
     let html = esc(text);
     html = html.replace(/\[\[([a-z0-9-]+)(?:\|([^\]]*))?\]\]/g, function (m, id, disp) {
       const w = VOCAB.words[id];
@@ -65,6 +65,7 @@ window.UI = (function () {
       (w.ex ? '<div class="wp-ex"><span class="en">' + esc(w.ex) + '</span><br>' + esc(w.exZh || '') + '</div>' : '') +
       '<div class="wp-actions">' +
       '<button class="btn wp-say">' + icon('volume') + '发音</button>' +
+      '<button class="btn ghost wp-go">' + icon('cards') + '看牌</button>' +
       '<button class="btn primary wp-add">' + icon(known ? 'check' : 'star') + (known ? '学习中 · ' + stTxt : '加入学习') + '</button>' +
       '</div>';
     document.body.appendChild(popEl);
@@ -79,6 +80,9 @@ window.UI = (function () {
 
     popEl.querySelector('.wp-close').onclick = closeWordPop;
     popEl.querySelector('.wp-say').onclick = function () { Speech.speak(w.w); };
+    popEl.querySelector('.wp-go').onclick = function () {
+      closeWordPop(); Router.go('#/deck/' + w.cardId);
+    };
     popEl.querySelector('.wp-add').onclick = function () {
       if (!Store.prog(id) && Store.enroll(id)) toast('已加入今日复习队列: ' + w.w);
       else toast(w.w + ' 已在队列中,明天 ' + dueHint(id));
@@ -130,8 +134,6 @@ window.UI = (function () {
     return a;
   }
 
-  const ORIGIN_LABEL = { greek: '希腊神话', roman: '罗马神话', aesop: '伊索寓言', bible: '圣经故事', norse: '北欧神话' };
-
   function pickPool(mode, label) {
     const allIds = Object.keys(VOCAB.words);
     const recent = Object.keys(Store.allProg())
@@ -139,43 +141,53 @@ window.UI = (function () {
       .slice(0, 20);
     const dueIds = Store.dueList().slice(0, 20);
 
-    let html = '<h3>选择练习范围</h3><div class="modal-sub">「' + esc(label) + '」模式 · 选择从哪些词开始</div>' +
+    const cardBtn = function (c) {
+      const mastered = c.wordIds.filter(function (id) { return statusOf(id) === 'mastered'; }).length;
+      return '<button class="pool-item" data-card="' + c.id + '"><b>' + esc(c.name) + '</b>' +
+        '<span>' + c.wordIds.length + ' 词 · 已掌握 ' + mastered + '</span></button>';
+    };
+    let grid = '<div class="pool-group-title">大阿卡纳</div><div class="pool-grid">' +
+      TAROT.cards.filter(function (c) { return c.arcana === 'major'; }).map(cardBtn).join('') + '</div>';
+    TAROT.suitOrder.forEach(function (suit) {
+      grid += '<div class="pool-group-title">' + TAROT.suitName[suit] + '</div><div class="pool-grid">' +
+        TAROT.cards.filter(function (c) { return c.suit === suit; }).map(cardBtn).join('') + '</div>';
+    });
+
+    const m = modal('<h3>选择一张牌</h3><div class="modal-sub">「' + esc(label) + '」模式 · 从哪张牌开始</div>' +
       '<div class="pool-quick">' +
       '<button class="btn pq-due">' + icon('refresh') + ' 到期词 (' + dueIds.length + ')</button>' +
       '<button class="btn pq-recent">' + icon('replay') + ' 最近学的 20 词</button>' +
       '<button class="btn pq-rand">' + icon('bolt') + ' 随机 20 词</button>' +
-      '</div><div class="pool-grid">';
-    VOCAB.stories.forEach(function (s) {
-      const mastered = s.wordIds.filter(function (id) { return statusOf(id) === 'mastered'; }).length;
-      html += '<button class="pool-item" data-story="' + s.id + '"><b>' + esc(s.title) + '</b>' +
-        '<span>' + ORIGIN_LABEL[s.origin] + ' · ' + s.wordIds.length + ' 词 · 已掌握 ' + mastered + '</span></button>';
-    });
-    html += '</div>';
-    const m = modal(html);
-    const launch = function (ids, title) { closeModal(); Session.run({ mode: mode, ids: ids, title: title }); };
+      '</div>' + grid);
+    const launch = function (ids, title) {
+      if (!ids.length) return toast('这里暂时没有可练的词');
+      closeModal(); Session.run({ mode: mode, ids: ids, title: title });
+    };
     m.querySelector('.pq-due').onclick = function () {
       if (!dueIds.length) return toast('当前没有到期词');
-      launch(dueIds, '到期词练习');
+      launch(dueIds, '到期词 · ' + label);
     };
     m.querySelector('.pq-recent').onclick = function () {
       if (!recent.length) return toast('还没有学习记录');
-      launch(recent, '最近学的 20 词');
+      launch(recent, '最近学的 20 词 · ' + label);
     };
     m.querySelector('.pq-rand').onclick = function () {
-      launch(shuffle(allIds.slice()).slice(0, 20), '随机 20 词');
+      launch(shuffle(allIds.slice()).slice(0, 20), '随机 20 词 · ' + label);
     };
     m.querySelectorAll('.pool-item').forEach(function (b) {
       b.onclick = function () {
-        const s = VOCAB.storyById[b.dataset.story];
-        launch(s.wordIds.slice(), s.title);
+        const c = TAROT.cardById[b.dataset.card];
+        if (!c) return;
+        launch(c.wordIds.slice(), c.name + ' · ' + label);
       };
     });
   }
 
   return {
     icon: icon, esc: esc, toast: toast,
-    renderStoryText: renderStoryText, showWordPop: showWordPop, closeWordPop: closeWordPop,
+    renderCardText: renderCardText, renderStoryText: renderCardText,
+    showWordPop: showWordPop, closeWordPop: closeWordPop,
     modal: modal, closeModal: closeModal, confirmModal: confirmModal,
-    pickPool: pickPool, shuffle: shuffle, ORIGIN_LABEL: ORIGIN_LABEL
+    pickPool: pickPool, shuffle: shuffle
   };
 })();

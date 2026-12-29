@@ -1,0 +1,200 @@
+[
+  {
+    "id": "major-00", "order": 0, "name": "愚者", "nameEn": "The Fool",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-00.webp",
+    "alt": "愚者牌：年轻人、白狗与悬崖",
+    "upright": { "keywords": ["启程", "信任", "天真"], "text": "背起行囊，先迈出一步。愚者不等万事俱备，他把未知当作入口，而不是威胁。" },
+    "reversed": { "keywords": ["鲁莽", "逃避", "分心"], "text": "只看天不看脚下，或把任性当作自由；先确认方向，再谈勇气。" },
+    "reading": "愚者站在悬崖边，背包很轻，心却很大。他把每一次出发都当作一场[[adventure]]，愿意为一个尚未验证的念头[[venture]]，也相信途中的每个[[event]]都会教他一点什么。旁人笑他满口[[nonsense]]，说他得到的一切都太[[gratuitous]]；他只是笑笑：若每一步都要先证明有用，人生就只剩下原地打转。"
+  },
+  {
+    "id": "major-01", "order": 1, "name": "魔术师", "nameEn": "The Magician",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-01.webp",
+    "alt": "魔术师牌：桌上四元素，头顶无限符号",
+    "upright": { "keywords": ["行动", "技艺", "显化"], "text": "工具都在桌上，缺的只是把念头变成动作的那一下。魔术师善于把资源重新排列，让计划开始发光。" },
+    "reversed": { "keywords": ["空谈", "操控", "自我怀疑"], "text": "只表演不落地，或怀疑自己根本没有能力；先做出一件小而真实的作品。" },
+    "reading": "魔术师把四样工具摆开，桌上没有一件多余的东西。他先在心中[[project]]一个清晰的画面，再把这份[[projection]]变成可执行的步骤；灵感不是凭空的[[conjecture]]，而是反复试验后的笃定。他盯住自己的目标[[object]]，也守住自己的[[credibility]]——说到的就要做到。旁人看见的是[[ingenious]]的手法，只有他知道，那份[[ingenuity]]来自无数次笨拙的练习。"
+  },
+  {
+    "id": "major-02", "order": 2, "name": "女祭司", "nameEn": "The High Priestess",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-02.webp",
+    "alt": "女祭司牌：黑白双柱与帷幕",
+    "upright": { "keywords": ["直觉", "静观", "隐秘知识"], "text": "答案不在喧闹处。女祭司坐在帷幕前，先听见自己，再听见世界。" },
+    "reversed": { "keywords": ["封闭", "猜疑", "忽视直觉"], "text": "把沉默变成拒绝沟通的墙，或用猜疑代替观察；允许自己知道，也允许自己被看见。" },
+    "reading": "女祭司坐在两根柱子之间，帷幕遮住了大半真相。她不急着下结论，而是先[[inspect]]每一个细节，把这次[[inspection]]当作一场静默的修习。她换一个[[perspective]]看当下，再在[[retrospect]]里回望走过的路，因此每一步都[[circumspect]]。她相信人能够[[perceive]]言语之外的东西；这份[[perception]]不是玄虚的[[concept]]，而是长期专注后生出的清明。她把内心最[[sacred]]的房间留作[[sanctuary]]，先在那里[[envision]]下一步，再逐页[[review]]旧笔记，[[revise]]旧判断——每一次[[revision]]，都让她更接近真正的答案。"
+  },
+  {
+    "id": "major-03", "order": 3, "name": "皇后", "nameEn": "The Empress",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-03.webp",
+    "alt": "皇后牌：麦田、宝座与金星符号",
+    "upright": { "keywords": ["丰饶", "滋养", "创造"], "text": "让种子按自己的季节生长。皇后不催促，她提供土壤、水分与耐心。" },
+    "reversed": { "keywords": ["耗竭", "过度付出", "创意枯竭"], "text": "把自己照顾到空，再要求自己开花；先补充，再给予。" },
+    "reading": "皇后坐在丰饶的花园里，脚边的麦穗由一颗颗种子[[generate]]而来。她相信生长有自己的[[genetic]]密码，也相信每个人都有独特的[[genius]]；只要给出[[genuine]]的照料，而不是虚假的催促，生命自会找到出口。她从不把[[satisfaction]]当作别人必须交付的结果，只问今天的照料是否[[satisfactory]]，是否足以[[satisfy]]真实的渴望。等雨水慢慢[[saturate]]土壤，花园会用自己的节奏回答她。"
+  },
+  {
+    "id": "major-04", "order": 4, "name": "皇帝", "nameEn": "The Emperor",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-04.webp",
+    "alt": "皇帝牌：石座、权杖与公羊头",
+    "upright": { "keywords": ["秩序", "责任", "边界"], "text": "自由需要骨架。皇帝画出边界，不是为了囚禁，而是为了让事物能够长久站立。" },
+    "reversed": { "keywords": ["僵化", "控制", "专制"], "text": "把规则当成唯一答案，把他人当成零件；好的秩序应当让人更能成长。" },
+    "reading": "皇帝面对一片空地，先不急着立起雕像，而是[[construct]]地基。他知道一座[[construction]]要经得起风雨，靠的是看不见的[[structure]]，而不是表面的装饰；[[structural]]的稳固，才是[[infrastructure]]真正的作用。他逐个清点[[component]]，调整整座建筑的[[composition]]，再在薄弱处[[reinforce]]；每一份[[reinforcement]]都让秩序更可靠。必要时他也会拆掉重来，[[reconstruct]]新的规则，而不是死守旧的城墙。"
+  },
+  {
+    "id": "major-05", "order": 5, "name": "教皇", "nameEn": "The Hierophant",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-05.webp",
+    "alt": "教皇牌：宝座上的宗教导师与两名弟子",
+    "upright": { "keywords": ["传统", "教导", "制度"], "text": "有些智慧必须通过传承抵达。教皇把前人走过的路整理成课程，让后来者少走弯路。" },
+    "reversed": { "keywords": ["教条", "盲从", "权威依赖"], "text": "把规则当成真理本身，或把服从当成美德；真正的传承允许提问。" },
+    "reading": "教皇坐在大殿中央，手边摊着厚重的经典。他愿意[[instruct]]每一个真心来问的人，把复杂的[[instruction]]拆成可以练习的步骤；他知道一位好的[[instructor]]不只是复述[[creed]]，更要让人学会辨别。来这里的人先学会[[submission]]——不是交出自己的判断，而是把傲慢放下，肯把作业[[submit]]给时间批改。墙壁上刻着前人的[[eulogy]]，也留着故事最后的[[epilogue]]：没有谁生来就是[[saint]]，神圣的[[sanctity]]来自日复一日的练习。真正的[[sanction]]不是压制，而是给成长盖章认可。"
+  },
+  {
+    "id": "major-06", "order": 6, "name": "恋人", "nameEn": "The Lovers",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-06.webp",
+    "alt": "恋人牌：伊甸园中的男女与天使",
+    "upright": { "keywords": ["选择", "联结", "价值一致"], "text": "真正的亲密不是没有分歧，而是在分歧里仍愿意看见彼此。" },
+    "reversed": { "keywords": ["失衡", "回避选择", "价值观冲突"], "text": "一边说愿意，一边不肯承担；先问自己到底在选什么。" },
+    "reading": "恋人站在两棵树下，中间是一位递来选择的天使。她愿意给不同的声音一点[[credence]]，不让外界的喧闹[[distract]]自己的判断；最难的不是说服对方，而是慢慢找到可以共同生活的[[consensus]]。她明白，[[consent]]不是一句勉强的“好”，而是两个人都清楚边界、也愿意为选择负责。爱不是急着合二为一，而是在一次次真诚的对话里，仍然选择站到彼此身边。"
+  },
+  {
+    "id": "major-07", "order": 7, "name": "战车", "nameEn": "The Chariot",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-07.webp",
+    "alt": "战车牌：披甲御者、黑白狮身人面兽",
+    "upright": { "keywords": ["意志", "前进", "掌控方向"], "text": "两只狮身人面兽朝不同方向拉扯，战车手只做一件事：握紧缰绳，目光向前。" },
+    "reversed": { "keywords": ["失控", "急躁", "方向撕裂"], "text": "速度很快，却不知道要去哪里；停下来校准，比盲目加速更有用。" },
+    "reading": "战车手一早[[convene]]同行的人，分清这一程的对手是谁——不是别人，而是自己的犹疑[[versus]]松懈。他要[[prevent]]偏航，知道[[prevention]]永远比事后补救省力；一位[[courier]]送来路况，他顺着[[current]]的方向调整，而不是被它卷走。此刻[[currently]]还看不清终点，但缰绳在手，他可以先让车轮慢慢[[accelerate]]。每一次[[acceleration]]都必须配上更稳的呼吸，因为真正的[[velocity]]不只是快，而是朝着正确的方向持续前进。"
+  },
+  {
+    "id": "major-08", "order": 8, "name": "力量", "nameEn": "Strength",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-08.webp",
+    "alt": "力量牌：女子温柔地合上狮子的嘴",
+    "upright": { "keywords": ["勇气", "耐心", "以柔克刚"], "text": "她不是靠蛮力合上狮子的嘴，而是把手放到它耳边，等它安静下来。" },
+    "reversed": { "keywords": ["自我怀疑", "硬撑", "情绪失控"], "text": "把坚持变成硬扛，把勇气变成逞强；允许自己暂时软弱，也是力量。" },
+    "reading": "力量牌上的女子低头抚摸狮子，没有锁链，也没有命令。她[[resolute]]地站在它面前，却用最温柔的手势；真正的勇气不是一时爆发，而是在漫长的练习里[[persist]]。她的[[persistence]]让狮子学会了信任，也让自己学会在害怕时仍然向前。她会在该[[insist]]的时候守住底线，但从不靠吼叫证明自己。旁人称她[[valiant]]，她只是把每一次微小进步积成属于自己的[[valor]]。"
+  },
+  {
+    "id": "major-09", "order": 9, "name": "隐士", "nameEn": "The Hermit",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-09.webp",
+    "alt": "隐士牌：雪山上提灯的披风老人",
+    "upright": { "keywords": ["独处", "内省", "寻找真理"], "text": "隐士提着灯走进夜色，不是逃离人群，而是去听清自己心里的声音。" },
+    "reversed": { "keywords": ["孤立", "逃避", "拒绝帮助"], "text": "把独处变成与世隔绝，把沉默变成拒绝；回望是为了看清，不是为了躲起。" },
+    "reading": "隐士独自走在雪线之上，提灯照向脚前的一小步。他习惯把经历写进[[chronicle]]，却不迷信整齐的[[chronology]]：真正的成长未必按[[chronological]]的顺序到来，有时一个新领悟会照亮很多旧事。他也警惕[[anachronism]]——把过时的答案硬塞给今天的自己。独处不是拒绝世界，而是等眼睛适应黑暗之后，看清哪一盏灯真正属于自己的。"
+  },
+  {
+    "id": "major-10", "order": 10, "name": "命运之轮", "nameEn": "Wheel of Fortune",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-10.webp",
+    "alt": "命运之轮牌：轮子、斯芬克斯与四方神兽",
+    "upright": { "keywords": ["转折", "周期", "顺势而为"], "text": "轮子升起又落下。好运不是抓得住的物件，而是变化之中仍然愿意学习的心。" },
+    "reversed": { "keywords": ["抗拒变化", "重复旧局", "失去节奏"], "text": "知道轮子在转，却仍想用旧办法控制它；先看见循环，再改变自己的站位。" },
+    "reading": "命运之轮在夜空中缓缓转动，城市与旷野随着轮辐交替出现。轮子不会问人准备好了没有，它只负责[[convert]]眼前的局面：一次[[conversion]]可能把顺境变成逆境，也可能让执念[[reverse]]成新的眼光。万物都[[revolve]]着自己的中心，但历史不会简单[[evolve]]，真正的[[revolution]]常从一个人决定换个活法开始。越是想控制一切，越容易被它[[involve]]进无休止的追逐；只有承认变数常在，轮子转到低处时，心里仍然有灯。"
+  },
+  {
+    "id": "major-11", "order": 11, "name": "正义", "nameEn": "Justice",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-11.webp",
+    "alt": "正义牌：天平与长剑前的王座",
+    "upright": { "keywords": ["公正", "因果", "诚实"], "text": "天平不只称量行为，也称量动机。正义要求我们看见证据，也看见自己的偏见。" },
+    "reversed": { "keywords": ["偏见", "逃避责任", "双重标准"], "text": "只挑有利于自己的证据，只对自己宽容；先承认偏心，才可能公正。" },
+    "reading": "正义牌上的天平微微倾斜，执剑的人却闭着眼——她在称量，不在复仇。她见过[[injustice]]，知道光靠愤怒无法[[justify]]以暴制暴；要在庭上[[judge]]一个人，必须把[[judgment]]建立在证据而不是情绪上。[[judicial]]的独立、[[jurisdiction]]的边界、[[jury]]的集体判断，都是为了让[[justice]]不沦为掌权者的方便说法。她要求每一份[[justification]]都经得起追问，也警惕[[perjury]]和[[prejudice]]——因为最公平的天平，先得承认它也会被手心的温度影响。"
+  },
+  {
+    "id": "major-12", "order": 12, "name": "倒吊人", "nameEn": "The Hanged Man",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-12.webp",
+    "alt": "倒吊人牌：单脚悬于树枝、头顶有光环",
+    "upright": { "keywords": ["暂停", "换位", "主动放下"], "text": "倒吊的人并非被困，他主动把世界翻过来看：脚在上，眼睛反而更清楚。" },
+    "reversed": { "keywords": ["无谓牺牲", "拖延", "殉道者情结"], "text": "停在半空不愿落地，把牺牲当成控制；先问这份等待是否仍有意义。" },
+    "reading": "倒吊人单脚系在树枝上，表情平静，头顶有一圈光。他先把急于求解的念头[[postpone]]，让身体换了一个[[posture]]，也换了一个看世界的角度。许多事情还[[pending]]时，他愿意[[suspend]]判断，接受这段[[suspension]]；悬而未决并不等于失败，有时只是时机未到。他不把一切都[[depend]]在外界上，也看见[[dependence]]与[[dependent]]的牵绊：真正的放下不是否定关系，而是不再用[[sacrifice]]绑架彼此。停一停，让光落下来，答案可能就在新的角度里。"
+  },
+  {
+    "id": "major-13", "order": 13, "name": "死神", "nameEn": "Death",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-13.webp",
+    "alt": "死神牌：黑甲骑士、白马与落日",
+    "upright": { "keywords": ["结束", "蜕变", "清理"], "text": "死神不是惩罚，而是清理。旧叶子落下，新的季节才有位置。" },
+    "reversed": { "keywords": ["抗拒结束", "停滞", "恐惧改变"], "text": "抓着已经死去的东西不放，只会让生命停在那里；允许告别，才有下一步。" },
+    "reading": "死神骑过荒野，脚下不是终点，而是换季的分界线。谁都以为自己可以[[immortal]]，可真正值得留下的不是肉体的[[immortality]]，而是活过时留下的光。承认自己只是[[mortal]]，并非[[morbid]]的悲观，而是把[[mortality]]变成珍惜今天的理由。他经过[[mortuary]]时没有加快脚步：每一次告别都在提醒活着的人，把重要的话现在就说。"
+  },
+  {
+    "id": "major-14", "order": 14, "name": "节制", "nameEn": "Temperance",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-14.webp",
+    "alt": "节制牌：天使将水从一只杯子倒进另一只",
+    "upright": { "keywords": ["调和", "适度", "耐心"], "text": "天使把水从一只杯子倒进另一只杯子，不急不缓。节制不是压抑，而是找到可以持续的节奏。" },
+    "reversed": { "keywords": ["失衡", "过度", "浮躁"], "text": "要么全有，要么全无，情绪在两个极端之间拉扯；回到中间，先调一杯温水。" },
+    "reading": "节制牌上的天使一脚踏在岸上，一脚浸在水里。她不急着把问题“处理掉”，而是先看清哪些东西需要[[dispose]]，哪些只要放进合适的[[disposal]]，就能不再占住心。她接纳情绪像[[fluid]]一样流动，而不是要求自己永不波动；面对[[chronic]]的旧习惯，她也不靠一次爆发来解决，而是每天调一点。她知道[[contemporary]]的焦虑大多来自太快，于是把执念放进水里慢慢[[dissolve]]，让两只杯子之间保持一条细而稳定的水线。"
+  },
+  {
+    "id": "major-15", "order": 15, "name": "恶魔", "nameEn": "The Devil",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-15.webp",
+    "alt": "恶魔牌：有角的身影与锁链下的两个人",
+    "upright": { "keywords": ["诱惑", "依附", "阴影"], "text": "链子其实很松，恶魔并没有锁上门。人害怕的是离开熟悉的东西。" },
+    "reversed": { "keywords": ["觉察", "松动", "重新选择"], "text": "看清自己并非毫无选择，是挣脱的第一步；不必一次斩断，先松开一枚扣子。" },
+    "reading": "恶魔蹲在黑色的石台上，火把照亮两张被欲望牵住的脸。有人把“想要”误当作自由，结果成了欲望的[[captive]]，还以为世界必须不断[[capture]]更多才能安心。消费、比较、证明自己，把人的[[capacity]]塞得满满的，像一份永远还不完的[[mortgage]]。最危险的不是欲望本身，而是那份[[insatiable]]的“还要更多”；当“必须”变成[[compulsory]]，人便把选择权交了出去。可锁链并不牢，只要肯承认自己在害怕什么，就能先松开第一枚扣子。"
+  },
+  {
+    "id": "major-16", "order": 16, "name": "高塔", "nameEn": "The Tower",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-16.webp",
+    "alt": "高塔牌：闪电击中塔顶，王冠坠落",
+    "upright": { "keywords": ["突变", "揭露", "旧结构崩塌"], "text": "闪电击中高塔，藏在地基里的裂缝终于显形。崩塌很痛，但也终止了摇摇欲坠。" },
+    "reversed": { "keywords": ["拖延崩塌", "恐惧改变", "小修小补"], "text": "明知结构已经坏了，却还想再加一层漆；快刀未必是坏事，先保住人，再谈重建。" },
+    "reading": "高塔被闪电劈中，王冠飞离塔顶，所有人都在坠落。那一瞬并不温柔：旧规则被人当面[[reject]]，异议被称作[[objection]]，再厚的墙也挡不住一场[[abrupt]]的醒悟。塔不是一天倒的，裂缝早已在暗处[[obstruct]]着每一次修补，只是没人愿意承认。真正的[[destruction]]从崩塌声里开始，火山般的情绪会[[erupt]]，一场迟到的[[eruption]]把沉默全数掀开。等尘埃落下，最重要的不是抢回旧砖，而是看清：这次[[rupture]]不是灾祸，是终于不必再假装完好；而旧的[[obstruction]]碎掉之后，脚下才出现真正能走的路。"
+  },
+  {
+    "id": "major-17", "order": 17, "name": "星星", "nameEn": "The Star",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-17.webp",
+    "alt": "星星牌：湖边倒水的女子与八颗星",
+    "upright": { "keywords": ["希望", "灵感", "疗愈"], "text": "星星不负责照亮整片夜空，它只提醒你抬头。在失落后仍愿意相信，就是希望。" },
+    "reversed": { "keywords": ["失去信心", "灵感枯竭", "自我怀疑"], "text": "看不到光时，不代表夜空空了；先守住一小件仍让你心动的事。" },
+    "reading": "星星牌上的女子在湖边倾倒清水，八颗星悬在头顶。她相信灵感不是等来的，而是把生活一点点拾起来，像拼一幅[[mosaic]]那样，让碎片重新出现图案。她在[[museum]]里久站，看前人的手迹，也唤醒自己心里的[[muse]]；一段[[music]]、一场[[musical]]或一位[[musician]]的坚持，都可能提醒她：美好并不因为世界糟糕而失效。那些在低谷里仍然温柔的瞬间，往往最[[memorable]]；希望不是否认黑夜，而是把一颗星交给明天。"
+  },
+  {
+    "id": "major-18", "order": 18, "name": "月亮", "nameEn": "The Moon",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-18.webp",
+    "alt": "月亮牌：月亮、双塔、狼与犬",
+    "upright": { "keywords": ["幻象", "潜意识", "不确定"], "text": "月光照亮道路，也拉长影子。别把想象当成证据，别让恐惧替你决定。" },
+    "reversed": { "keywords": ["看清迷雾", "释放恐惧", "回归理性"], "text": "雾气正在散开，残留的猜疑仍会作祟；把事实和担心分开，就能一步步走出夜色。" },
+    "reading": "月亮挂在两座塔之间，一条小路通向看不见的远方。夜里的人容易[[suspicious]]，把影子当成敌人，把别人的一句话放大成审判；情绪像潮水一样受[[influence]]，在毫无准备时被一股[[influx]]淹没。焦虑有时如同[[deluge]]，来得又急又满，仿佛要把所有秩序冲走。此时不妨把恐慌[[dilute]]：写下事实、猜测和担心，分开来看。月亮不负责替你驱散暗处，它只教你撑一把[[parasol]]，等天自己亮起来。"
+  },
+  {
+    "id": "major-19", "order": 19, "name": "太阳", "nameEn": "The Sun",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-19.webp",
+    "alt": "太阳牌：太阳、白马上的孩子与向日葵",
+    "upright": { "keywords": ["清明", "生命力", "成功"], "text": "太阳把一切照得清清楚楚。不用证明自己，只需真实地站在光里。" },
+    "reversed": { "keywords": ["过度曝光", "骄傲", "害怕被看见"], "text": "既想被看见又怕被审视，光辉成了负担；回到内在的暖，不必一直闪耀。" },
+    "reading": "太阳牌上，孩子骑着白马跃出围墙，向日葵朝着同一方向。阳光[[illuminate]]整片原野，也把阴影里的东西照得[[visible]]；真正的[[illumination]]不是把黑暗赶走，而是不再怕被看见。那些[[evident]]的[[evidence]]摆在眼前，不再需要反复辩解；当一个人肯[[expose]]自己的真实，短暂的不安也会变成成长的[[exposure]]。光会留下[[impression]]：不是因为他想[[impress]]谁，而是真诚本身足够[[impressive]]。[[lucid]]的思路来自清明的早晨，[[luminous]]的希望在[[solar]]的节律里生长；从冬至到[[solstice]]，太阳提醒我们，最长的夜之后，白昼一定会回来。用眼睛收集[[visual]]的细节，用[[vision]]看见更远的地方，再把想做的事[[visualize]]出来——光会替你指出路。"
+  },
+  {
+    "id": "major-20", "order": 20, "name": "审判", "nameEn": "Judgement",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-20.webp",
+    "alt": "审判牌：号角、复起的人们与远山",
+    "upright": { "keywords": ["觉醒", "清算", "召唤"], "text": "号角响起，沉睡的人从棺木里坐起。审判不是恐吓，而是一次诚实的自我评估。" },
+    "reversed": { "keywords": ["自责", "逃避反思", "拖延决定"], "text": "把评估变成否定，或把号角声当作耳旁风；看清事实，不等于给自己定罪。" },
+    "reading": "审判牌上，天使的号角划破天空，人们从长眠中醒来。过去不会因为被忘记就失效，但也不必被当成[[absolute]]的判决；一次认真的[[evaluation]]，比一句[[absolutely]]的“我不行”更有用。哪些选择仍然[[valid]]，哪些早已失去[[validity]]，都要拿到光下重新称量。觉醒不是听见别人喊你的名字，而是听见内心那只号角之后，愿意回答：我听见了，我准备换一种活法。"
+  },
+  {
+    "id": "major-21", "order": 21, "name": "世界", "nameEn": "The World",
+    "arcana": "major", "suit": null, "rank": null,
+    "image": "assets/tarot/rws/major-21.webp",
+    "alt": "世界牌：花环中的舞者与四角守护者",
+    "upright": { "keywords": ["完成", "整合", "走向更大的世界"], "text": "舞者在花环中起舞，四个角落的守护者各守一方。世界不是终点，而是你已经能带着完整的自己出发。" },
+    "reversed": { "keywords": ["未完成", "视野狭窄", "害怕离开舒适区"], "text": "离终点只差一步，却总想等一个更方便的时机；先收好这一章，再开下一章。" },
+    "reading": "世界牌中央的舞者拿着两根权杖，四周的花环围成一个圆。桌上摊开一本[[atlas]]，指尖越过[[atlantic]]，也在地图上寻找传说中的[[atlantis]]。他把好奇心伸向[[universe]]：每一片[[continent]]，都像[[heterogeneous]]的人群与[[homogeneous]]的乡音交织在一起；真正[[universal]]的东西，不要求所有地方变得一样，而是允许[[indigenous]]的东西被看见。出海的人需要[[nautical]]与[[naval]]的知识，更需要[[navigate]]的勇气；当[[navigation]]在风浪中失灵，[[navy]]的纪律能让人守住队伍。可世界并不只在大洋另一边，它也藏在一次[[convention]]的自愿相聚里：把复杂的规则说清，让合作变得[[convenient]]，也为彼此留一点[[convenience]]。旅程的最后，舞者发现花环并不困住她——合上地图，世界已在她的脚步里。"
+  }
+]

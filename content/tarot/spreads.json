@@ -1,0 +1,15 @@
+[
+  {
+    "id": "daily",
+    "name": "每日运势 · 五牌阵",
+    "subtitle": "每天固定抽满五张，从牌面读出今天的运势与词",
+    "count": 5,
+    "positions": [
+      { "key": "theme", "label": "今日主题", "prompt": "今天最核心的能量", "slot": "center" },
+      { "key": "wind", "label": "顺风", "prompt": "正在推你向前的力量", "slot": "left" },
+      { "key": "under", "label": "暗流", "prompt": "需要留意的隐形阻力", "slot": "right" },
+      { "key": "act", "label": "行动", "prompt": "今天可以落实的一步", "slot": "bottom" },
+      { "key": "echo", "label": "回响", "prompt": "这一天留下的余音", "slot": "top" }
+    ]
+  }
+]
